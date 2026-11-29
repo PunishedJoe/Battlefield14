@@ -556,8 +556,8 @@
       suitstorage2:
       - state: equipped-BACKPACK
   - type: Gun
-    minAngle: 5.5
-    maxAngle: 5.5
+    minAngle: 6
+    maxAngle: 6
     fireRate: 10 # 600 RPM
     angleIncrease: 3
     angleDecay: 10
@@ -568,20 +568,20 @@
     - Burst
     burstCooldown: 0.2
     soundGunshot:
-      collection: BF_MP5_Gunshots
+      collection: BF_UMP45_Gunshots
       params:
         volume: -5
   - type: ChamberMagazineAmmoProvider
     soundRack:
-      path: /Audio/_Battlefield14/Weapons/Guns/MP5/uc_mp5_rack.ogg
+      path: /Audio/_Battlefield14/Weapons/Guns/UMP45/rack.ogg
       params:
         volume: -3
     soundBoltClosed:
-      path: /Audio/_Battlefield14/Weapons/Guns/MP5/uc_mp5_slap.ogg
+      path: /Audio/_Battlefield14/Weapons/Guns/UMP45/chamber.ogg
       params:
         volume: -3
     soundBoltOpened:
-      path: /Audio/_Battlefield14/Weapons/Guns/MP5/uc_mp5_chlock.ogg
+      path: /Audio/_Battlefield14/Weapons/Guns/UMP45/chpull.ogg
       params:
         volume: -3
         variation: 0.125
@@ -590,8 +590,8 @@
       gun_magazine:
         name: Magazine
         startingItem: MagazineSubmachinegunUMP45
-        insertSound: /Audio/_Battlefield14/Weapons/Guns/MP5/uc_mp5_magin.ogg
-        ejectSound: /Audio/_Battlefield14/Weapons/Guns/MP5/uc_mp5_magout.ogg
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/UMP45/magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/UMP45/magout.ogg
         priority: 2
         whitelist:
           tags:
