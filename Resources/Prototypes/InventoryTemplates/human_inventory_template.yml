@@ -186,6 +186,6 @@
       stripTime: 3
       uiWindowPos: 1,2
       strippingWindowPos: 0,3
-      dependsOn: outerClothing
+      dependsOn: jumpsuit
       displayName: Webbing
     # End BF14
