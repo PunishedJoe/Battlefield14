@@ -1467,3 +1467,102 @@
     magState: mag
     steps: 1
     zeroVisible: true
+
+#region AK-12 prototype
+
+- type: entity
+  name: AK-12 prototype
+  parent: BaseWeaponRifleRUAK74
+  id: WeaponRifleRUAK12Prototype
+  description: The prototype for the AK-12, which deviates noticably from the typical AK platform with an ambidexterous thumb fire selector and forward ambidexterous fire selector.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi
+    state: icon
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12Proto.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - map: ["barrelAttachment"]
+        sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+        offset: 0.6875 , 0.031 # 22 , -1
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AN94.rsi
+  - type: MagazineVisuals
+    magState: mag
+    steps: 1
+    zeroVisible: true
+  - type: Gun
+    availableModes:
+    - FullAuto
+    - Burst
+    - SemiAuto
+    selectedMode: FullAuto
+    shotsPerBurst: 3
+    burstFireRate: 10.8
+    burstCooldown: 0.3
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazineRifleAK74Black
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF_CartridgeRifle545x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF_CartridgeRifle545x39
+      attachment_barrel:
+        name: Barrel attachment
+        whitelist:
+          tags:
+            - BF14Bayonet6h4
+  - type: ExtendDescription
+    descriptionList:
+      - description: Takes AK-74 pattern magazines.
+        color: "#4f94ad"
+        requireDetailRange: true
+      - description: Takes 6h4 pattern bayonets.
+        color: "#4f94ad"
+        requireDetailRange: true
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+      gun_chamber: !type:ContainerSlot
+      attachment_barrel: !type:ContainerSlot
+  - type: ESAttachableGun
+    slots:
+    - name: barrel attachment
+      containerId: attachment_barrel
+      whitelist:
+        tags:
+        - BF14Bayonet6h4
+  - type: ActivatableUI
+    key: enum.ESAttachableGunUiKey.Key
+    verbOnly: true
+    verbText: es-gun-attachments-verb-text
+  - type: UserInterface
+    interfaces:
+      enum.ESAttachableGunUiKey.Key:
+        type: ESGunAttachmentBui
+  - type: ESItemMapper
+    mappings:
+      barrelAttachment:
+      - containerId: attachment_barrel
+        state: bayonet-6h4
+        whitelist:
+          tags:
+          - BF14Bayonet6h4

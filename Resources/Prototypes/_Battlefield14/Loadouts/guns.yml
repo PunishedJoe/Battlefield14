@@ -154,6 +154,23 @@
   - !type:GroupLoadoutEffect
     proto: BF_RGF_VET
 
+#region VDV
+
+- type: loadout
+  id: LoadoutGunAK12
+  name: AK-12
+  equipment:
+    suitstorage: WeaponRifleRUAK12
+
+- type: loadout
+  id: LoadoutGunAK12Prototype
+  name: AK-12 prototype
+  equipment:
+    suitstorage: WeaponRifleRUAK12Prototype
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: BF_VDV_VET
+
 #region SWAT
 
 - type: loadout

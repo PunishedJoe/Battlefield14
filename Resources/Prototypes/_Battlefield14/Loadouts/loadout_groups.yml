@@ -466,6 +466,15 @@
   - LoadoutGunAK74MUUK
 
 - type: loadoutGroup
+  id: BF_LongarmsVDVRifleman
+  name: loadout-group-BF14-longarm
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - LoadoutGunAK12
+  - LoadoutGunAK12Prototype
+
+- type: loadoutGroup
   id: BF_LongarmsOMONSergeant
   name: loadout-group-BF14-longarm
   minLimit: 1
