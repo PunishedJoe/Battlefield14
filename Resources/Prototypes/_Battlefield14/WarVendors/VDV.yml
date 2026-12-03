@@ -81,8 +81,10 @@
       entries:
       - id: WeaponRifleRUAK12
         amount: 50
+      - id: WeaponRifleRUAK15
+        amount: 2
       - id: WeaponRifleRUAK203
-        amount: 5
+        amount: 3
       - id: WeaponRifleRUAKS74U
         amount: 5
       - id: WeaponSubmachinegunRUVityaz

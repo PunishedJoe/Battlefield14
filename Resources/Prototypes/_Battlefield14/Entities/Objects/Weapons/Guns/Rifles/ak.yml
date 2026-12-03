@@ -211,7 +211,7 @@
   name: AK-12
   parent: BaseWeaponRifleRUAK74
   id: BaseWeaponRifleRUAK12
-  description: A "modernised" '74 pattern rifle, which looks attractive but doesn't advance much farther than the AK74M.
+  description: Type one AK-12, a "modernised" '74 pattern rifle, which looks attractive but doesn't advance much farther than the AK-74M.
   abstract: true
   components:
   - type: Item
@@ -222,7 +222,7 @@
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
-      - state: base
+      - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
       - state: grip-ak12
@@ -443,12 +443,12 @@
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-UUK
       - state: grip-UUK
-      - state: handguard-UUK
+      - state: handguard-ak12
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.781 , 0.09
-      - state: collimator-1p87black
-      - state: foregrip-polymerblack
+      - state: collimator-1p87
+      - state: foregrip-polymer
       - state: mag-ak74black-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: WieldedCrosshair
@@ -674,12 +674,11 @@
   name: AK-12
   parent: BaseWeaponRifleRUAK12
   id: WeaponRifleRUAK12
-  description: A "modernised" '74 pattern rifle, which looks attractive but doesn't advance much farther than the AK74M.
   components:
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
-      - state: base
+      - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
       - state: grip-ak12
@@ -760,7 +759,7 @@
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
-      - state: base
+      - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
       - state: grip-ak12
@@ -804,13 +803,13 @@
     maxOffset: 5
     pvsIncrease: 0.35
 
-#region AK-12SK
+#region AK-12K
 
 - type: entity
-  name: AK-12SK
+  name: AK-12K
   parent: BaseWeaponRifleRUAK12
-  id: WeaponRifleRUAK12SK
-  description: A shorter version of the AK-12 rifle, with a slightly shorter barrel than the AK-12K (no S) and lacking the suppressor package.
+  id: WeaponRifleRUAK12K
+  description: A compact version of the AK-12 rifle, effectively an AKS-74u in AK-12 pattern. Ordered for airborne units.
   components:
   - type: Item
     size: Large
@@ -821,12 +820,13 @@
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
-      - state: base
+      - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
-      - state: stock-ak12k
+      - state: stock-ak12malt
+      - state: grip-ak12m
       - state: handguard-ak12
-      - state: foregrip-polymer
-      - state: barrel-aks74u
+      - state: foregrip-cag
+      - state: barrel-ak12k
       - state: collimator-1p87
       - state: mag-ak12-0
         map: ["enum.GunVisualLayers.Mag"]
@@ -839,8 +839,8 @@
     - FullAuto
 
 - type: entity
-  parent: WeaponRifleRUAK12SK
-  id: WeaponRifleRUAK12SKTracerGreen
+  parent: WeaponRifleRUAK12K
+  id: WeaponRifleRUAK12KTracerGreen
   suffix: Tracer, Green
   components:
   - type: ItemSlots
@@ -1262,6 +1262,99 @@
           - BF14Bayonet6h3
   - type: MagazineVisuals
     magState: mag-ak203
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+      gun_chamber: !type:ContainerSlot
+      attachment_barrel: !type:ContainerSlot
+  - type: ESAttachableGun
+    slots:
+    - name: es-gun-attachments-slot-name-barrel
+      containerId: attachment_barrel
+      whitelist:
+        tags:
+        - BF14Bayonet6h3
+  - type: ActivatableUI
+    key: enum.ESAttachableGunUiKey.Key
+    verbOnly: true
+    verbText: es-gun-attachments-verb-text
+  - type: UserInterface
+    interfaces:
+      enum.ESAttachableGunUiKey.Key:
+        type: ESGunAttachmentBui
+  - type: ESItemMapper
+    mappings:
+      barrelAttachment:
+      - containerId: attachment_barrel
+        state: bayonet-6h3
+        whitelist:
+          tags:
+          - BF14Bayonet6h3
+  - type: ExtendDescription
+    descriptionList:
+      - description: Takes AKM pattern magazines.
+        color: "#4f94ad"
+        requireDetailRange: true
+      - description: Takes 6h3 pattern bayonets.
+        color: "#4f94ad"
+        requireDetailRange: true
+
+#region AK-15
+
+- type: entity
+  name: AK-15
+  parent: BaseWeaponRifleRUAKM
+  id: WeaponRifleRUAK15
+  description: The 7.62x39 variant of the AK-12 family.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    state: icon-ak103
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base-ak12
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-ak12m
+      - state: grip-ak12m
+      - state: handguard-ak12
+      - state: barrel-ak12
+      - map: ["barrelAttachment"]
+        offset: 0.78, 0.09
+      - state: mag-ak103-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazineRifleAK103
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - MagazineRifleAKM
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF_CartridgeRifle762x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF_CartridgeRifle762x39
+      attachment_barrel:
+        insertSound: /Audio/Items/screwdriver.ogg
+        ejectSound: /Audio/Items/screwdriver.ogg
+        priority: 0
+        whitelist:
+          tags:
+          - BF14Bayonet6h3
+  - type: MagazineVisuals
+    magState: mag-ak103
   - type: ContainerContainer
     containers:
       gun_magazine: !type:ContainerSlot
