@@ -70,24 +70,27 @@
       choices: { BF14Topicals: 2 }
       entries:
       - id: BF14AdvancedTraumaKit
-      - id: AU14HemostaticGauzePacket
+      - id: BF14GauzePacket
       - id: BF14AdvancedBurnKit
     - name: Misc
       entries:
       - id: Syringe
+        amount: 10
       - id: Tourniquet
+        amount: 20
       - id: Medkit
         name: empty medkit
+        amount: 10
     - name: Sustainment
       entries:
       - id: BoxMRE
-        amount: 50
+        amount: 10
       - id: FoodSnackNutribrick
-        amount: 50
+        amount: 20
       - id: DrinkMREFlask
-        amount: 50
+        amount: 20
       - id: OxygenTankFilled
-        amount: 50
+        amount: 20
 
 #region civilian inventory
 - type: entity
@@ -142,24 +145,27 @@
       choices: { BF14Topicals: 2 }
       entries:
       - id: BF14AdvancedTraumaKit
-      - id: AU14HemostaticGauzePacket
+      - id: BF14GauzePacket
       - id: BF14AdvancedBurnKit
     - name: Misc
       entries:
       - id: Syringe
+        amount: 10
       - id: Tourniquet
+        amount: 20
       - id: Medkit
         name: empty medkit
+        amount: 10
     - name: Sustainment
       entries:
       - id: BoxMRE
-        amount: 50
+        amount: 10
       - id: FoodSnackNutribrick
-        amount: 50
+        amount: 20
       - id: DrinkMREFlask
-        amount: 50
+        amount: 20
       - id: OxygenTankFilled
-        amount: 50
+        amount: 20
 
 #region machines
 

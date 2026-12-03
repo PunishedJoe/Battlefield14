@@ -21,7 +21,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-ak74
-      - state: ironsight-ak74
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -106,7 +105,6 @@
       - state: grip-ak74black
       - state: handguard-ak74black
       - state: barrel-ak74
-      - state: ironsight-ak74
       - state: mag-ak74black-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -156,7 +154,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-akm
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -225,7 +222,7 @@
       - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
-      - state: grip-ak12
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: barrel-ak12
       - state: collimator-1p87
@@ -281,7 +278,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.781 , 0.09
-      - state: ironsight-ak74
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -364,7 +360,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.781 , 0.09
-      - state: ironsight-ak74
       - state: mag-ak74black-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -441,8 +436,8 @@
     layers:
       - state: base
         map: ["enum.GunVisualLayers.Base"]
-      - state: stock-UUK
-      - state: grip-UUK
+      - state: stock-ak12
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: barrel-ak74
       - map: ["barrelAttachment"]
@@ -477,7 +472,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.6875 , 0.065
-      - state: ironsight-ak74
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -574,7 +568,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-aks74u
-      - state: ironsight-aks74u
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -653,7 +646,6 @@
       - state: grip-ak74
       - state: handguard-ak74
       - state: barrel-aks74u
-      - state: ironsight-aks74u
       - state: supp
         offset: -0.03, 0
       - state: mag-ak74-0
@@ -681,7 +673,7 @@
       - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
-      - state: grip-ak12
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: barrel-ak12
       - map: ["barrelAttachment"]
@@ -754,7 +746,7 @@
   name: AK-12 (Magnifier)
   parent: WeaponRifleRUAK12
   id: WeaponRifleRUAK12Magnified
-  description: A "modernised" '74 pattern rifle, which looks attractive but doesn't advance much farther than the AK74M. This one has a magnifier.
+  description: Type one AK-12, a "modernised" '74 pattern rifle, which looks attractive but doesn't advance much farther than the AK-74M. This one has a magnifier.
   components:
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
@@ -762,14 +754,16 @@
       - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12
-      - state: grip-ak12
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: barrel-ak12
       - map: ["barrelAttachment"]
         offset: 0.6875 , 0.09
       - state: collimator-1p87
+        offset: 0.03125 , 0 # 1,0
       - state: foregrip-polymer
       - state: magnifier
+        offset: -0.03125 , 0 # -1,0
       - state: mag-ak12-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: ItemSlots
@@ -823,7 +817,7 @@
       - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12malt
-      - state: grip-ak12m
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: foregrip-cag
       - state: barrel-ak12k
@@ -866,7 +860,7 @@
 #region AK-74 FSB MOD.
 
 - type: entity
-  name: AK-74 FSB MOD.
+  name: AK-74 FSB.
   parent: BaseWeaponRifleRUAK74
   id: WeaponRifleRUAK74FSB
   description: An AK-74 with aftermarket parts geared towards the needs of the FSB.
@@ -881,10 +875,12 @@
     layers:
       - state: base
         map: ["enum.GunVisualLayers.Base"]
-      - state: stock-cag
-      - state: grip-cag
+      - state: stock-ak12
+      - state: grip-ak74black
+      - state: barrel-ak74
       - state: handguard-cag
-      - state: barrel-cag
+      - state: foregrip-polymeralt
+        offset: 0.03125 , 0 # 1,0
       - state: scope-lpvo-cag
       - state: supp
         offset: 0.18, 0
@@ -904,7 +900,7 @@
     slots:
       gun_magazine:
         name: Magazine
-        startingItem: MagazineRifleRPK74
+        startingItem: MagazineRifleRPK74Black
         insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
         ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
         priority: 2
@@ -930,6 +926,84 @@
       sprite: _Battlefield14/Interface/MousePointer/optics.rsi
       state: acog
 
+#region AK-105 FSB MOD.
+
+- type: entity
+  name: AK-105 FSB.
+  parent: BaseWeaponRifleRUAK74
+  id: WeaponRifleRUAK105FSB
+  description: An AK-105 with aftermarket parts geared towards the needs of the FSB.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
+    size: Large
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    state: icon-cag
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-ak12
+      - state: grip-ak74black
+      - state: barrel-ak100carbine
+      - state: handguard-cag
+      - state: foregrip-cag
+        offset: 0.03125 , 0 # 1,0
+      - state: collimator-1p87
+      - state: mag-cag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazineRifleRPK74Black
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF_CartridgeRifle545x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF_CartridgeRifle545x39
+  - type: MagazineVisuals
+    magState: mag-cag
+
+#region AKS-74UB FSB
+
+- type: entity
+  name: AKS-74u FSB.
+  parent: WeaponRifleRUAKS74UB
+  id: WeaponRifleRUAKS74UBFSB
+  description: A '74u with a PBS-4 suppressor slapped on it; meant for special forces and paratroopers.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-folding
+      - map: ["stockAttachment"]
+      - state: grip-ak74
+      - state: handguard-ak12
+      - state: foregrip-cag
+      - state: barrel-aks74u
+      - state: supp
+        offset: -0.03, 0
+      - state: mag-ak74-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun
+    projectileSpeed: 40
+
 #region AKM
 
 - type: entity
@@ -954,7 +1028,6 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1046,7 +1119,6 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1076,7 +1148,6 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1104,7 +1175,6 @@
       - state: barrel-akm
       - map: ["barrelAttachment"]
         offset: 0.718, 0.09
-      - state: ironsight-ak74
       - state: mag-akm-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1134,7 +1204,6 @@
       - state: barrel-ak74
       - map: ["barrelAttachment"]
         offset: 0.78, 0.09
-      - state: ironsight-ak74
       - state: mag-ak103-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1228,8 +1297,6 @@
       - state: barrel-ak203
       - map: ["barrelAttachment"]
         offset: 0.75, 0.1
-      - state: ironsight-ak74
-        offset: -0.18, 0
       - state: mag-ak203-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
@@ -1318,7 +1385,7 @@
       - state: base-ak12
         map: ["enum.GunVisualLayers.Base"]
       - state: stock-ak12m
-      - state: grip-ak12m
+      - state: grip-ak74black
       - state: handguard-ak12
       - state: barrel-ak12
       - map: ["barrelAttachment"]

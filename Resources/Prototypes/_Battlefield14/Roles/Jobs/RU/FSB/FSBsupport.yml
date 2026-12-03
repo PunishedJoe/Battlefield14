@@ -45,7 +45,7 @@
   equipment:
     id: FSBSupportPDA
     ears: ClothingHeadsetAltRU
-    belt: ClothingBeltMilitaryWebbingRUFilledAK74
+    belt: ClothingBeltMilitaryWebbingRUFilledAK74Black
     jumpsuit: ClothingUniformJumpsuitRUGorka
     head: ClothingHeadHatHelmetRU6b47Alt
     helmetattachment: ClothingHelmetAttachmentNVGsBasicPACT
@@ -65,7 +65,7 @@
     back:
     - BoxMagazineVOG25HEFrag
     - SupplyBoxAmmoRUFilledFSB
-    - WeaponRifleRUAKS74UB
+    - WeaponRifleRUAK105FSB
     - BoxMagazineVOG25HEFrag
     - FlashlightMilitaryAlt
     - ClothingMaskGasRussia
@@ -77,7 +77,7 @@
   equipment:
     id: FSBSupportPDA
     ears: ClothingHeadsetAltRU
-    belt: ClothingBeltMilitaryWebbingRUFilledAK74
+    belt: ClothingBeltMilitaryWebbingRUFilledAK74Black
     jumpsuit: ClothingUniformJumpsuitRUGorka
     head: ClothingHeadHatSkullcrusher
     helmetattachment: ClothingHelmetAttachmentNVGsBasic # TODO replace with BF14 version
@@ -97,7 +97,7 @@
     back:
     - BoxMagazineVOG25HEFrag
     - SupplyBoxAmmoRUFilledFSB
-    - WeaponRifleRUAKS74UB
+    - WeaponRifleRUAK105FSB
     - BoxMagazineVOG25HEFrag
     - FlashlightMilitaryAlt
     - ClothingMaskGasRussia

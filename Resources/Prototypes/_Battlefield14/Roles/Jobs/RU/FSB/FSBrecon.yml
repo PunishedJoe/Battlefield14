@@ -56,7 +56,7 @@
     gloves: ClothingHandsGlovesCombat
     back: ClothingBackpackRucksackBlack
     neck: ClothingNeckIFFtapeFSB
-    suitstorage: WeaponRifleRUAKS74UB
+    suitstorage: WeaponRifleRUAKS74UBFSB
     pocket1: PouchMedkitFilledMarsoc
     pocket2: PouchGrenadesFilledVDVScout
     leftarmband: BF14ClothingArmbandSheathKnifeTaiga
@@ -90,7 +90,7 @@
     gloves: ClothingHandsGlovesCombat
     back: ClothingBackpackRucksackBlack
     neck: ClothingNeckIFFtapeFSB
-    suitstorage: WeaponRifleRUAKS74UB
+    suitstorage: WeaponRifleRUAKS74UBFSB
     pocket1: PouchMedkitFilledMarsoc
     pocket2: PouchGrenadesFilledVDVScout
     leftarmband: BF14ClothingArmbandSheathKnifeTaiga
