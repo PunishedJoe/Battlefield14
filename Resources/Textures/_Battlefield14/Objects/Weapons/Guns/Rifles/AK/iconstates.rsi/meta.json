@@ -161,7 +161,7 @@
             "name": "handguard-cag"
         },
         {
-            "name": "handguard-UUK"
+            "name": "handguard-rpk74black"
         },
         {
             "name": "handguard-ak203"
@@ -185,6 +185,9 @@
             "name": "barrel-aks74u"
         },
         {
+            "name": "barrel-ak100carbine"
+        },
+        {
             "name": "barrel-ak203"
         },
         {
@@ -197,16 +200,10 @@
             "name": "grip-ak74black"
         },
         {
-            "name": "grip-ak12"
-        },
-        {
             "name": "grip-ak12m"
         },
         {
             "name": "grip-cag"
-        },
-        {
-            "name": "grip-UUK"
         },
         {
             "name": "grip-ak203"
@@ -219,12 +216,6 @@
         },
         {
             "name": "foregrip-cag"
-        },
-        {
-            "name": "ironsight-ak74"
-        },
-        {
-            "name": "ironsight-aks74u"
         },
         {
             "name": "collimator-1p87"

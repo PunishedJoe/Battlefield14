@@ -45,7 +45,7 @@
   equipment:
     id: FSBRiflemanPDA
     ears: ClothingHeadsetAltRU
-    belt: ClothingBeltMilitaryWebbingRUFilledAK74
+    belt: ClothingBeltMilitaryWebbingRUFilledAK74Black
     jumpsuit: ClothingUniformJumpsuitRUGorka
     head: ClothingHeadHatHelmetRU6b47Alt
     helmetattachment: ClothingHelmetAttachmentNVGsBasicPACT
@@ -78,7 +78,7 @@
   equipment:
     id: FSBRiflemanPDA
     ears: ClothingHeadsetAltRU
-    belt: ClothingBeltMilitaryWebbingRUFilledAK74
+    belt: ClothingBeltMilitaryWebbingRUFilledAK74Black
     jumpsuit: ClothingUniformJumpsuitRUGorka
     head: ClothingHeadHatSkullcrusher
     helmetattachment: ClothingHelmetAttachmentNVGsBasicPACT
