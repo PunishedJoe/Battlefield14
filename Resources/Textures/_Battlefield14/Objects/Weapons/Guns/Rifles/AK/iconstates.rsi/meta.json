@@ -47,6 +47,9 @@
             "name": "base"
         },
         {
+            "name": "base-ak12"
+        },
+        {
             "name": "bolt-open"
         },
         {
@@ -75,6 +78,9 @@
         },
         {
             "name": "mag-cag-0"
+        },
+        {
+            "name": "mag-ak101-0"
         },
         {
             "name": "mag-ak103-0"
@@ -134,7 +140,10 @@
             "name": "stock-ak203"
         },
         {
-            "name": "stock-ak12k"
+            "name": "stock-ak12m"
+        },
+        {
+            "name": "stock-ak12malt"
         },
         {
             "name": "handguard-mpi"
@@ -167,6 +176,9 @@
             "name": "barrel-ak12"
         },
         {
+            "name": "barrel-ak12k"
+        },
+        {
             "name": "barrel-cag"
         },
         {
@@ -188,6 +200,9 @@
             "name": "grip-ak12"
         },
         {
+            "name": "grip-ak12m"
+        },
+        {
             "name": "grip-cag"
         },
         {
@@ -200,7 +215,7 @@
             "name": "foregrip-polymer"
         },
         {
-            "name": "foregrip-polymerblack"
+            "name": "foregrip-polymeralt"
         },
         {
             "name": "foregrip-cag"
@@ -213,9 +228,6 @@
         },
         {
             "name": "collimator-1p87"
-        },
-        {
-            "name": "collimator-1p87black"
         },
         {
             "name": "scope-lpvo-cag"
