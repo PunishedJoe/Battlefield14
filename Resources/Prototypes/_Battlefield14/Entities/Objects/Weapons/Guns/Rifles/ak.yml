@@ -978,6 +978,32 @@
   - type: MagazineVisuals
     magState: mag-cag
 
+#region AKS-74UB FSB
+
+- type: entity
+  name: AKS-74u FSB.
+  parent: WeaponRifleRUAKS74UB
+  id: WeaponRifleRUAKS74UBFSB
+  description: A '74u with a PBS-4 suppressor slapped on it; meant for special forces and paratroopers.
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-folding
+      - map: ["stockAttachment"]
+      - state: grip-ak74
+      - state: handguard-ak12
+      - state: foregrip-cag
+      - state: barrel-aks74u
+      - state: supp
+        offset: -0.03, 0
+      - state: mag-ak74-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Gun
+    projectileSpeed: 40
+
 #region AKM
 
 - type: entity
