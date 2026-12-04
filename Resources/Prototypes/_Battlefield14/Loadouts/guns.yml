@@ -229,3 +229,17 @@
   name: KS-23M gun case
   inhand:
   - BF14WeaponCaseLongRUKS23M
+
+#region MISC
+
+- type: loadout
+  id: LoadoutGunG36K
+  name: G36K
+  equipment:
+    suitstorage: WeaponRifleDEG36K
+
+- type: loadout
+  id: LoadoutGunXM8
+  name: M8A1
+  equipment:
+    suitstorage: WeaponRifleUSXM8
