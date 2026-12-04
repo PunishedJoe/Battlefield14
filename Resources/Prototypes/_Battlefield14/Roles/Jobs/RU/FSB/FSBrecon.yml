@@ -56,14 +56,14 @@
     gloves: ClothingHandsGlovesCombat
     back: ClothingBackpackRucksackBlack
     neck: ClothingNeckIFFtapeFSB
-    suitstorage: WeaponRifleRUAKS74UBFSB
+    suitstorage: WeaponRifleRUAKS74UMOD
     pocket1: PouchMedkitFilledMarsoc
     pocket2: PouchGrenadesFilledVDVScout
     leftarmband: BF14ClothingArmbandSheathKnifeTaiga
     rightarmband: ClothingArmbandThighHolsterFilledRUSR1MP
   storage:
     back:
-    - ArmorPlateMedium
+    - ArmorPlateMediumPackaged
     - HandheldStationMapUnpowered
     - Rangefinder
     - MagazinePistolSR1MP
@@ -90,15 +90,15 @@
     gloves: ClothingHandsGlovesCombat
     back: ClothingBackpackRucksackBlack
     neck: ClothingNeckIFFtapeFSB
-    suitstorage: WeaponRifleRUAKS74UBFSB
+    suitstorage: WeaponRifleRUAKS74UMOD
     pocket1: PouchMedkitFilledMarsoc
     pocket2: PouchGrenadesFilledVDVScout
     leftarmband: BF14ClothingArmbandSheathKnifeTaiga
     rightarmband: ClothingArmbandThighHolsterFilledRUSR1MP
   storage:
     back:
-    - ArmorPlateMedium
-    - HandheldStationMapUnpowered
+    - ArmorPlateMediumPackaged
+    - HandHeldMassScanner
     - Rangefinder
     - MagazinePistolSR1MP
     - MagazinePistolSR1MP

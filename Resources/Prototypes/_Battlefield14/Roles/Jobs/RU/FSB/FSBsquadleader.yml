@@ -63,7 +63,7 @@
     rightarmband: ClothingArmbandThighHolsterFilledRUSR1MP
   storage:
     back:
-    - ArmorPlateMedium
+    - ArmorPlateMediumPackaged
     - HandheldStationMapUnpowered
     - MagazinePistolSR1MP
     - MagazinePistolSR1MP
@@ -98,8 +98,8 @@
     rightarmband: ClothingArmbandThighHolsterFilledRUSR1MP
   storage:
     back:
-    - ArmorPlateMedium
-    - HandheldStationMapUnpowered
+    - ArmorPlateMediumPackaged
+    - HandHeldMassScanner
     - MagazinePistolSR1MP
     - MagazinePistolSR1MP
     - CrowbarRed

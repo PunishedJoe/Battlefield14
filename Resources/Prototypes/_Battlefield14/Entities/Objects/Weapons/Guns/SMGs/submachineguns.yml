@@ -951,6 +951,29 @@
   - type: Appearance
 
 - type: entity
+  name: Saiga-9
+  parent: WeaponSubmachinegunRUVityaz
+  id: WeaponSubmachinegunRUSaiga9
+  description: A civilian, semi auto only variant of the PP-19 vityaz.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/Saiga9.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/SMGs/Vityaz.rsi
+  - type: Gun
+    fireRate: 5
+    availableModes:
+    - SemiAuto
+    selectedMode: SemiAuto
+
+- type: entity
   name: PP-91 Kedr
   parent: BaseWeaponSubMachineGun
   id: WeaponSubmachinegunRUKedr
