@@ -636,6 +636,8 @@
   id: WeaponRifleRUAKS74UB
   description: A '74u with a PBS-4 suppressor slapped on it; meant for special forces and paratroopers.
   components:
+  - type: Item
+    size: Huge
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
@@ -857,7 +859,58 @@
           tags:
             - BF_CartridgeRifle545x39
 
-#region AK-74 FSB MOD.
+#region AK-105 FSB
+
+- type: entity
+  name: AK-105
+  parent: BaseWeaponRifleRUAK74M
+  id: WeaponRifleRUAK105
+  description: The 5.45 carbine part of the AK-100 series.
+  components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK74M.rsi
+    size: Large
+  - type: Icon
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    state: icon-ak74m
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: stock-ak74black
+      - state: grip-ak74black
+      - state: barrel-ak100carbine
+      - state: handguard-ak74black
+      - state: mag-ak74black-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK74M.rsi
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: MagazineRifleAK74Black
+        insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
+        ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - MagazineRifleAK74
+        whitelistFailPopup: gun-magazine-whitelist-fail
+      gun_chamber:
+        name: Chamber
+        startingItem: BF_CartridgeRifle545x39
+        priority: 1
+        whitelist:
+          tags:
+            - BF_CartridgeRifle545x39
+  - type: MagazineVisuals
+    magState: mag-ak74black
+  - type: Gun
+    projectileSpeed: 40
+
+#region AK-74 FSB
 
 - type: entity
   name: AK-74 FSB.
@@ -866,7 +919,7 @@
   description: An AK-74 with aftermarket parts geared towards the needs of the FSB.
   components:
   - type: Item
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi # temp
   - type: Icon
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     state: icon-cag
@@ -887,7 +940,7 @@
       - state: mag-cag-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK12.rsi # temp
   - type: Gun
     angleIncrease: 3
     soundGunshot:
@@ -926,16 +979,16 @@
       sprite: _Battlefield14/Interface/MousePointer/optics.rsi
       state: acog
 
-#region AK-105 FSB MOD.
+#region AK-105 FSB
 
 - type: entity
   name: AK-105 FSB.
-  parent: BaseWeaponRifleRUAK74
+  parent: WeaponRifleRUAK105
   id: WeaponRifleRUAK105FSB
   description: An AK-105 with aftermarket parts geared towards the needs of the FSB.
   components:
   - type: Item
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi
     size: Large
   - type: Icon
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
@@ -955,7 +1008,7 @@
       - state: mag-cag-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: Clothing
-    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK74MOD.rsi
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AK105FSB.rsi
   - type: ItemSlots
     slots:
       gun_magazine:
@@ -978,14 +1031,16 @@
   - type: MagazineVisuals
     magState: mag-cag
 
-#region AKS-74UB FSB
+#region AKS-74UB MOD
 
 - type: entity
-  name: AKS-74u FSB.
+  name: AKS-74u MOD.
   parent: WeaponRifleRUAKS74UB
-  id: WeaponRifleRUAKS74UBFSB
-  description: A '74u with a PBS-4 suppressor slapped on it; meant for special forces and paratroopers.
+  id: WeaponRifleRUAKS74UMOD
+  description: "An old AKS-74u 'modernised' with a PBS-4 suppressor, modern handguard and foregrip."
   components:
+  - type: Item
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/iconstates.rsi
     layers:
@@ -1001,8 +1056,8 @@
         offset: -0.03, 0
       - state: mag-ak74-0
         map: ["enum.GunVisualLayers.Mag"]
-  - type: Gun
-    projectileSpeed: 40
+  - type: Clothing
+    sprite: _Battlefield14/Objects/Weapons/Guns/Rifles/AK/AKS74UMOD.rsi
 
 #region AKM
 
