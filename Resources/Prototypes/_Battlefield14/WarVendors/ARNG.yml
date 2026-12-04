@@ -168,7 +168,7 @@
         amount: 5
       - id: PouchFlaresFilledGlowsticksBlue
         amount: 5
-      - id: ClothingArmbandDumpPouchBlack
+      - id: BF14ClothingWebbingDumpPouchBlack
         amount: 2
     - name: Utility
       entries:

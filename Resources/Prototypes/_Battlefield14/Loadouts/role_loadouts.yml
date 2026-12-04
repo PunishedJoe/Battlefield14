@@ -14,7 +14,7 @@
   - BF_NATOIFF
   - BF_SoldierGloves
   - BF_JumpsuitsUSMC
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -32,7 +32,7 @@
   - BF_SoldierGloves
   - BF_JumpsuitsUSMC
   - BF_GrenadePouch40x46
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -49,7 +49,7 @@
   - BF_NATOIFF
   - BF_SoldierGloves
   - BF_JumpsuitsUSMC
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_Map
@@ -65,7 +65,7 @@
   - BF_NATOIFF
   - BF_SoldierGloves
   - BF_JumpsuitsUSMC
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -82,7 +82,7 @@
   - BF_SoldierGloves
   - BF_JumpsuitsUSMC
   - BF_NATOIFF
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_Map
@@ -97,7 +97,7 @@
   - BF_NATOIFF
   - BF_SoldierGloves
   - BF_JumpsuitsUSMC
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_Map
@@ -108,14 +108,14 @@
 - type: roleLoadout
   id: JobHECUSquadLeader
   groups:
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_MiscItemsNATO
   - BF_Map
 
 - type: roleLoadout
   id: JobHECURifleman
   groups:
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_CombatMasks
   - BF_MiscItemsNATO
   - BF_Map
@@ -123,7 +123,7 @@
 - type: roleLoadout
   id: JobHECUMedic
   groups:
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_CombatMasks
   - BF_MiscItemsNATO
   - BF_Map
@@ -131,7 +131,7 @@
 - type: roleLoadout
   id: JobHECUSupport
   groups:
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_MiscItemsNATO
   - BF_Map
 
@@ -142,7 +142,7 @@
   groups:
   - BF_SoldierGlassesTan
   - BF_NATOIFF
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -155,7 +155,7 @@
   - BF_SoldierGlassesTan
   - BF_CombatMasks
   - BF_NATOIFF
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -167,7 +167,7 @@
   groups:
   - BF_CombatMasks
   - BF_NATOIFF
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -182,7 +182,7 @@
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
   - BF_GrenadePouch40x46
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -197,7 +197,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -213,7 +213,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -229,7 +229,7 @@
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
   - BF_GrenadePouch40x46
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -245,7 +245,7 @@
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
   - BF_LongarmsARNGRifleman
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_Map
@@ -259,7 +259,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_PistolsUSMCSL
@@ -274,7 +274,7 @@
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
   - BF_LongarmsARNGMedic
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_Map
@@ -288,7 +288,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_LongarmsARNGRecon
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksTan
   - BF_MiscItemsNATO
   - BF_Map
@@ -301,7 +301,7 @@
   groups:
   - BF_CrewGlasses
   - BF_WPSGloves
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsIND
   - BF_Map
@@ -312,7 +312,7 @@
   groups:
   - BF_CrewGlasses
   - BF_WPSGloves
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsIND
   - BF_Map
@@ -323,7 +323,7 @@
   groups:
   - BF_CrewGlasses
   - BF_WPSGloves
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsIND
   - BF_Map
@@ -337,7 +337,7 @@
   - BF_SoldierGlassesGreen
   - BF_CombatMasks
   - BF_WPSGloves
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -351,7 +351,7 @@
   - BF_SoldierGlassesGreen
   - BF_CombatMasks
   - BF_WPSGloves
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -364,7 +364,7 @@
   - BF_SoldierGlassesGreen
   - BF_CombatMasks
   - BF_WPSGloves
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -380,7 +380,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_PistolsBW
@@ -395,7 +395,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_PistolsBW
@@ -410,7 +410,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -424,7 +424,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_PistolsBW
@@ -438,7 +438,7 @@
   - BF_CombatMasks
   - BF_SoldierGloves
   - BF_NATOIFF
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -451,7 +451,7 @@
   - BF_SoldierGloves
   - BF_NATOIFF
   - BF_HelmetAttachmentNATO
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_BackpacksBlack
   - BF_MiscItemsNATO
   - BF_Map
@@ -471,7 +471,7 @@
   - BF_SoldierGloves
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsRGFSL
@@ -487,7 +487,7 @@
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
   - BF_GrenadePouchVOG25
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsRGFSL
@@ -503,7 +503,7 @@
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
   - BF_LongarmsRGFRifleman
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_Map
@@ -517,7 +517,7 @@
   - BF_SoldierGloves
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_Map
@@ -531,7 +531,7 @@
   - BF_SoldierGloves
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -545,7 +545,7 @@
   - BF_SoldierGloves
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_Map
@@ -558,7 +558,7 @@
   - BF_CombatMasks
   - BF_SoldierGloves
   - BF_PACTIFF
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_Map
@@ -577,7 +577,7 @@
   - BF_PACTIFF
   - BF_SoldierGloves
   - BF_JumpsuitsVDV
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -596,7 +596,7 @@
   - BF_SoldierGloves
   - BF_JumpsuitsVDV
   - BF_GrenadePouchVOG25
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -614,7 +614,7 @@
   - BF_PACTIFF
   - BF_SoldierGloves
   - BF_JumpsuitsVDV
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_LongarmsVDVRifleman
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
@@ -632,7 +632,7 @@
   - BF_PACTIFF
   - BF_SoldierGloves
   - BF_JumpsuitsVDV
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -649,7 +649,7 @@
   - BF_PACTIFF
   - BF_SoldierGloves
   - BF_JumpsuitsVDV
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_Map
@@ -666,7 +666,7 @@
   - BF_PACTIFF
   - BF_SoldierGloves
   - BF_JumpsuitsVDV
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_Map
@@ -679,7 +679,7 @@
   groups:
   - BF_SoldierGlassesGreen
   - BF_CombatMasks
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -690,7 +690,7 @@
   groups:
   - BF_SoldierGlassesGreen
   - BF_CombatMasks
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - ContractorWallet
@@ -700,7 +700,7 @@
   groups:
   - BF_SoldierGlassesGreen
   - BF_CombatMasks
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - ContractorWallet
@@ -709,7 +709,7 @@
   id: JobRKhBMedic
   groups:
   - BF_CombatMasks
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - ContractorWallet
@@ -722,7 +722,7 @@
   - BF_VDVHead
   - BF_SoldierGlassesGreen
   - BF_PACTIFF
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -734,7 +734,7 @@
   - BF_SoldierGlassesGreen
   - BF_CombatMasks
   - BF_PACTIFF
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -745,7 +745,7 @@
   groups:
   - BF_CombatMasks
   - BF_PACTIFF
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - ContractorWallet
@@ -755,31 +755,31 @@
 - type: roleLoadout
   id: JobFSBSquadLeader
   groups:
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - ContractorWallet # required so you spawn with anything
 
 - type: roleLoadout
   id: JobFSBRifleman
   groups:
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - ContractorWallet
 
 - type: roleLoadout
   id: JobFSBSupport
   groups:
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - ContractorWallet
 
 - type: roleLoadout
   id: JobFSBMedic
   groups:
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - ContractorWallet
 
 - type: roleLoadout
   id: JobFSBRecon
   groups:
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - ContractorWallet
 
 #region OMON
@@ -793,7 +793,7 @@
   - BF_SoldierGloves
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -809,7 +809,7 @@
   - BF_SoldierGloves
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_PistolsVDVSL
@@ -825,7 +825,7 @@
   - BF_SoldierGloves
   - BF_PACTIFF
   - BF_HelmetAttachmentPACT
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsPACT
   - BF_Map
@@ -842,7 +842,7 @@
   - BF_CrewGlasses
   - BF_CombatMasks
   - BF_WPSGloves
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsIND
   - ContractorWallet
@@ -853,7 +853,7 @@
   - BF_CrewGlasses
   - BF_CombatMasks
   - BF_WPSGloves
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsIND
   - ContractorWallet
@@ -864,7 +864,7 @@
   - BF_CrewGlasses
   - BF_CombatMasks
   - BF_WPSGloves
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_BackpacksBlack
   - BF_MiscItemsIND
   - ContractorWallet
@@ -912,7 +912,7 @@
   - BF_CombatMasks
   - BF_CrewGlasses
   - BF_JumpsuitsSuspectUS
-  - BF_PouchSuspect
+  - BF_WebbingSuspect
   - BF_WPSGloves
   - BF_ShoesCivilian
   - BF_MiscItemsIND
@@ -925,7 +925,7 @@
   - BF_CombatMasks
   - BF_CrewGlasses
   - BF_SoldierGloves
-  - BF_PouchNATO
+  - BF_WebbingNATO
   - BF_MiscItemsNATO
   - BF_NATOIFF
   - ContractorWallet
@@ -937,7 +937,7 @@
   - BF_CombatMasks
   - BF_CrewGlasses
   - BF_SoldierGloves
-  - BF_PouchPACT
+  - BF_WebbingPACT
   - BF_MiscItemsPACT
   - BF_PACTIFF
   - ContractorWallet
@@ -998,34 +998,40 @@
   - BF_MiscItemsIND
   - ContractorWallet
 
-#region Misc
+#region TDM
 
 - type: roleLoadout
   id: JobTDMBlue
   groups:
+  - BF_WebbingNATO
   - ContractorWallet
 
 - type: roleLoadout
   id: JobTDMBluePointman
   groups:
+  - BF_WebbingNATO
   - ContractorWallet
 
 - type: roleLoadout
   id: JobTDMBlueMarksman
   groups:
+  - BF_WebbingNATO
   - ContractorWallet
 
 - type: roleLoadout
   id: JobTDMRed
   groups:
+  - BF_WebbingPACT
   - ContractorWallet
 
 - type: roleLoadout
   id: JobTDMRedPointman
   groups:
+  - BF_WebbingPACT
   - ContractorWallet
 
 - type: roleLoadout
   id: JobTDMRedMarksman
   groups:
+  - BF_WebbingPACT
   - ContractorWallet

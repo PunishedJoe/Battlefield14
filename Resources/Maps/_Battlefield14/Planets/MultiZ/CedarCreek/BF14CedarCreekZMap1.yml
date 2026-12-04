@@ -65959,7 +65959,7 @@ entities:
           showEnts: False
           occludes: True
           ent: null
-- proto: ClothingArmbandDumpPouchBlack
+- proto: BF14ClothingWebbingDumpPouchBlack
   entities:
   - uid: 11094
     components:

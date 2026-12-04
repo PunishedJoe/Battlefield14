@@ -9,9 +9,6 @@
     sprite: _Battlefield14/Objects/Misc/pouches.rsi
     layers:
       - state: utility
-  - type: Clothing
-    slots: WEBBING
-    quickEquip: false
   - type: Item
     size: Small
     shape:
@@ -112,9 +109,6 @@
     sprite: _Battlefield14/Objects/Misc/pouches.rsi
     layers:
       - state: firstaid_injector
-  - type: Clothing
-    sprite: null
-    slots: WEBBING
   - type: ItemSlots
     slots:
       injector1:

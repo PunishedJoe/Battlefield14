@@ -543,41 +543,40 @@
   - LoadoutGunSR1MPVDVSLVET
   - LoadoutGunRUTT33VDVVET
 
-#region POUCHES
+#region WEBBING
 
 - type: loadoutGroup
-  id: BF_PouchNATO
-  name: loadout-group-BF14-pouch
+  id: BF_WebbingNATO
+  name: loadout-group-BF14-webbing
   minLimit: 0
   maxLimit: 1
   loadouts:
-  - LoadoutPouchMags
-  - LoadoutPouchDump
-  - LoadoutPouchFlaresGlowsticksBlue
-  - LoadoutPouchFlares
-  - LoadoutPouchGasMask
+  - LoadoutWebbingDumpPouch
+  - LoadoutWebbingVestBlack
+  - LoadoutWebbingVestBlackFilledGlowsticksBlue
+  - LoadoutWebbingVestWhite
 
 - type: loadoutGroup
-  id: BF_PouchPACT
-  name: loadout-group-BF14-pouch
+  id: BF_WebbingPACT
+  name: loadout-group-BF14-webbing
   minLimit: 0
   maxLimit: 1
   loadouts:
-  - LoadoutPouchMags
-  - LoadoutPouchDump
-  - LoadoutPouchFlaresGlowsticksRed
-  - LoadoutPouchFlares
-  - LoadoutPouchGasMask
+  - LoadoutWebbingDumpPouch
+  - LoadoutWebbingVestBlack
+  - LoadoutWebbingVestBlackFilledGlowsticksRed
+  - LoadoutWebbingVestWhite
 
 - type: loadoutGroup
-  id: BF_PouchSuspect
-  name: loadout-group-BF14-pouch
+  id: BF_WebbingSuspect
+  name: loadout-group-BF14-webbing
   minLimit: 0
   maxLimit: 1
   loadouts:
-  - LoadoutPouchMagsPistolUSP45
-  - LoadoutPouchDump
-  - LoadoutPouchFlares
+  - LoadoutWebbingDumpPouch
+  - LoadoutWebbingDumpPouchFilledUSP45
+  - LoadoutWebbingVestBlack
+  - LoadoutWebbingVestBlackFilledGlowsticksGreen
 
 #region MISC
 

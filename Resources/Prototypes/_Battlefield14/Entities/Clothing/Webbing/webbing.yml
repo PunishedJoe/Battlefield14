@@ -1,0 +1,108 @@
+#region Base
+
+- type: entity
+  parent: ClothingArmbandBase
+  id: BF14ClothingBaseWebbingStorage
+  abstract: true
+  components:
+  - type: Item
+    size: Large
+  - type: Clothing
+    slots: WEBBING
+  - type: Storage
+    grid:
+    - 0,0,1,2
+    maxItemSize: Normal
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: UseDelay
+    delay: 0.5
+  - type: ExplosionResistance
+    damageCoefficient: 0.8
+
+#region Storage
+
+- type: entity
+  parent: BF14ClothingBaseWebbingStorage
+  id: BF14ClothingWebbingDumpPouchBlack
+  name: black dump pouch
+  description: A small bag which you can strap on your leg, able to store medium sized items, like tools, or empty magazines.
+  components:
+  - type: Item
+    size: Large
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Accessories/dumppouchblack.rsi
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Accessories/dumppouchblack.rsi
+    slots: WEBBING
+    clothingVisuals:
+      webbing:
+      - state: equipped-ARMBANDLEFT
+  - type: Storage
+    grid:
+    - 0,0,1,2
+    maxItemSize: Normal
+
+- type: entity
+  parent: BF14ClothingBaseWebbingStorage
+  id: BF14ClothingWebbingVestBlack
+  name: webbing vest
+  description: A vest with enough room for five small items.
+  components:
+  - type: Item
+    size: Large
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Webbing/tgmc.rsi
+    state: vest_black
+  - type: Clothing
+    sprite: _Battlefield14/Clothing/Webbing/tgmc.rsi
+    slots: WEBBING
+  - type: Storage
+    grid:
+    - 0,0,4,1
+    maxItemSize: Small
+    blacklist:
+      tags:
+        - Magazine
+        - Grenade
+        - BreachingCharge
+        - Cartridge40x46mmGrenade
+    storageOpenSound:
+      collection: BF_Magpouch_Open
+      params:
+        volume: -1
+        variation: 0.125
+    storageCloseSound:
+      collection: BF_Magpouch_Open
+      params:
+        volume: -1
+        variation: 0.125
+    storageInsertSound:
+      collection: BF_Magpouch_Insert
+      params:
+        volume: -1
+        variation: 0.125
+    storageRemoveSound:
+      collection: BF_Magpouch_Remove
+      params:
+        volume: -1
+        variation: 0.125
+  - type: ExtendDescription
+    descriptionList:
+      - description: Cannot store magazines or explosives.
+        color: red
+        requireDetailRange: false
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlack
+  id: BF14ClothingWebbingVestWhite
+  components:
+  - type: Sprite
+    sprite: _Battlefield14/Clothing/Webbing/tgmc.rsi
+    state: vest_white
