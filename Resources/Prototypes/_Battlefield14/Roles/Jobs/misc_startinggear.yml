@@ -51,7 +51,41 @@
 #region TDM blue
 
 - type: startingGear
-  id: BF14TDMGearBlue
+  id: BF14TDMGearBlue # for joining from the lobby
+  equipment:
+    id: USMCRiflemanIDCard
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorBlueTDM
+    head: ClothingHeadHatHelmetUSFAST
+    balaclava: ClothingBalaclavaMilitary
+    ears: ClothingHeadsetAltUS
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: ClothingOuterArmorPCVExtendedRecharging
+    belt: ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilled
+    back: ClothingBackpackButtpackSurplus
+    neck: ClothingNeckIFFBlue
+    leftarmband: FlashlightMilitaryUS
+#    suitstorage: WeaponRifleDEG36K
+    pocket1: WeaponPistolATGlock20
+    pocket2: PouchFirstAidFilled
+  storage:
+    back:
+    - BiofoamCanister
+    - CrowbarRed
+    - DefensiveGrenadeUSM67
+    - Tourniquet
+    - BF14PinpointerBlueIntel
+    belt:
+    - MagazinePistolGlock20
+    - MagazinePistolGlock20
+    - MagazineRifleG36
+    - MagazineRifleG36
+    - MagazineRifleG36
+    - MagazineRifleG36
+    - MagazineRifleG36
+
+- type: startingGear
+  id: BF14TDMGearBlueAlt # for admin spawn
   equipment:
     id: USMCRiflemanIDCard
     jumpsuit: ClothingUniformJumpsuitMilitaryColorBlueTDM
@@ -154,7 +188,41 @@
 #region TDM red
 
 - type: startingGear
-  id: BF14TDMGearRed
+  id: BF14TDMGearRed # for joining from the lobby
+  equipment:
+    id: VDVRiflemanIDCard
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorRedTDM
+    head: ClothingHeadHatHelmetUSFAST
+    balaclava: ClothingBalaclavaMilitary
+    ears: ClothingHeadsetAltRU
+    gloves: ClothingHandsGlovesFingerless
+    outerClothing: ClothingOuterArmorPCVExtendedRecharging
+    belt: ClothingBeltAssault
+    shoes: ClothingShoesBootsJackFilledRU
+    back: ClothingBackpackButtpackSurplus
+    neck: ClothingNeckIFFRed
+    leftarmband: FlashlightMilitaryAlt
+#    suitstorage: WeaponRifleRUAK74M
+    pocket1: WeaponPistolATGlock20
+    pocket2: PouchFirstAidFilled
+  storage:
+    back:
+    - BiofoamCanisterRed
+    - CrowbarRed
+    - DefensiveGrenadeUSM67
+    - Tourniquet
+    - BF14PinpointerRedIntel
+    belt:
+    - MagazinePistolGlock20
+    - MagazinePistolGlock20
+    - MagazineRifleAK74Black
+    - MagazineRifleAK74Black
+    - MagazineRifleAK74Black
+    - MagazineRifleAK74Black
+    - MagazineRifleAK74Black
+
+- type: startingGear
+  id: BF14TDMGearRedAlt # for admin spawn
   equipment:
     id: VDVRiflemanIDCard
     jumpsuit: ClothingUniformJumpsuitMilitaryColorRedTDM

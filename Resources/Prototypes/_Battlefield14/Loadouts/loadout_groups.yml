@@ -543,6 +543,24 @@
   - LoadoutGunSR1MPVDVSLVET
   - LoadoutGunRUTT33VDVVET
 
+- type: loadoutGroup
+  id: BF_LongarmsTDMRed
+  name: loadout-group-BF14-longarm
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - LoadoutGunAK74M
+  - LoadoutGunAK12Prototype
+
+- type: loadoutGroup
+  id: BF_LongarmsTDMBlue
+  name: loadout-group-BF14-longarm
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - LoadoutGunG36K
+  - LoadoutGunXM8
+
 #region WEBBING
 
 - type: loadoutGroup

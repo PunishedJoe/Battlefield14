@@ -1004,6 +1004,7 @@
   id: JobTDMBlue
   groups:
   - BF_WebbingNATO
+  - BF_LongarmsTDMBlue
   - ContractorWallet
 
 - type: roleLoadout
@@ -1022,6 +1023,7 @@
   id: JobTDMRed
   groups:
   - BF_WebbingPACT
+  - BF_LongarmsTDMRed
   - ContractorWallet
 
 - type: roleLoadout

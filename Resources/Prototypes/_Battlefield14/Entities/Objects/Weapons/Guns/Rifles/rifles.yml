@@ -911,7 +911,6 @@
         map: ["enum.GunVisualLayers.Base"]
       - state: mag-0
         map: ["enum.GunVisualLayers.Mag"]
-      - state: stripes
       - state: supp
         offset: 0.22, 0
       - state: holosight

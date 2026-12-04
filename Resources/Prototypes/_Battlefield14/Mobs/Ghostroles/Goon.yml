@@ -20,7 +20,7 @@
   suffix: BF14
   components:
   - type: Loadout
-    prototypes: [BF14TDMGearBlue]
+    prototypes: [BF14TDMGearBlueAlt]
   - type: RandomMetadata
     nameSegments:
     - names_tdm_goon_first
@@ -49,7 +49,7 @@
   suffix: BF14
   components:
   - type: Loadout
-    prototypes: [BF14TDMGearRed]
+    prototypes: [BF14TDMGearRedAlt]
   - type: RandomMetadata
     nameSegments:
     - names_tdm_goon_first
