@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Administration;
 using Content.Server.Labels;
 using Content.Shared.Administration;

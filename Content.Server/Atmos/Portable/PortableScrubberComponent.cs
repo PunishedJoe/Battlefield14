@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Atmos;
 using Content.Shared.Guidebook;
 using Content.Shared.Construction.Prototypes; // Frontier

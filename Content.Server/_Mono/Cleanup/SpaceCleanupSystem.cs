@@ -5,13 +5,11 @@ using Content.Shared._Mono.CCVar;
 using Content.Shared.Mind.Components;
 using Content.Shared.Physics;
 using Robust.Shared.Configuration;
-using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Physics;
 using Robust.Shared.Physics.Components;
 using Robust.Shared.Physics.Collision.Shapes;
 using Robust.Shared.Physics.Systems;
-using System.Reflection;
 
 namespace Content.Server._Mono.Cleanup;
 
@@ -22,22 +20,22 @@ public sealed class SpaceCleanupSystem : BaseCleanupSystem<PhysicsComponent>
 {
     [Dependency] private readonly CleanupHelperSystem _cleanup = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;
-    private object _manifold = default!;
-    private MethodInfo _testOverlap = default!;
-    [Dependency] private readonly SharedMapSystem _map = default!;
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;
     [Dependency] private readonly PricingSystem _pricing = default!;
+
+    private delegate bool TestOverlap(IPhysShape shapeA, int indexA, PhysShapeCircle shapeB, int indexB,
+        in Transform xfA, in Transform xfB, bool ignoreShapeSkin);
+
+    private TestOverlap _testOverlap = default!;
 
     private float _maxDistance;
     private float _maxGridDistance;
     private float _maxPrice;
 
     private EntityQuery<CleanupImmuneComponent> _immuneQuery;
-    private EntityQuery<FixturesComponent> _fixQuery;
     private EntityQuery<HTNComponent> _htnQuery;
     private EntityQuery<MapGridComponent> _gridQuery;
     private EntityQuery<MindContainerComponent> _mindQuery;
-    private EntityQuery<PhysicsComponent> _physQuery;
 
     public override void Initialize()
     {
@@ -47,24 +45,20 @@ public sealed class SpaceCleanupSystem : BaseCleanupSystem<PhysicsComponent>
         _cleanupInterval = TimeSpan.FromSeconds(600);
 
         _immuneQuery = GetEntityQuery<CleanupImmuneComponent>();
-        _fixQuery = GetEntityQuery<FixturesComponent>();
         _htnQuery = GetEntityQuery<HTNComponent>();
         _gridQuery = GetEntityQuery<MapGridComponent>();
         _mindQuery = GetEntityQuery<MindContainerComponent>();
-        _physQuery = GetEntityQuery<PhysicsComponent>();
 
         Subs.CVar(_cfg, MonoCVars.CleanupMaxGridDistance, val => _maxGridDistance = val, true);
         Subs.CVar(_cfg, MonoCVars.SpaceCleanupDistance, val => _maxDistance = val, true);
         Subs.CVar(_cfg, MonoCVars.SpaceCleanupMaxValue, val => _maxPrice = val, true);
 
-        var manifoldType = typeof(SharedMapSystem).Assembly.GetType("Robust.Shared.Physics.Collision.IManifoldManager");
-        if (manifoldType != null)
-        {
-            _manifold = IoCManager.ResolveType(manifoldType);
-            var testOverlapMethod = manifoldType.GetMethod("TestOverlap");
-            if (testOverlapMethod != null)
-                _testOverlap = testOverlapMethod.MakeGenericMethod(typeof(IPhysShape), typeof(PhysShapeCircle));
-        }
+        // The engine's shape overlap API is internal.
+        var manifoldType = typeof(SharedPhysicsSystem).Assembly.GetType("Robust.Shared.Physics.Collision.IManifoldManager", throwOnError: true)!;
+        var manifold = IoCManager.ResolveType(manifoldType);
+        _testOverlap = manifoldType.GetMethod("TestOverlap")!
+            .MakeGenericMethod(typeof(IPhysShape), typeof(PhysShapeCircle))
+            .CreateDelegate<TestOverlap>(manifold);
     }
 
     protected override bool ShouldEntityCleanup(EntityUid uid)
@@ -125,9 +119,7 @@ public sealed class SpaceCleanupSystem : BaseCleanupSystem<PhysicsComponent>
             var anch = isA ? contact.EntityA : contact.EntityB;
 
             var xf = _physics.GetLocalPhysicsTransform(anch, xform);
-            var shape = fix.Shape;
-
-            if ((bool?)_testOverlap.Invoke(_manifold, [shape, 0, shapeB, 0, xf, xfB]) ?? false)
+            if (_testOverlap(fix.Shape, 0, shapeB, 0, xf, xfB, false))
                 return true;
         }
 

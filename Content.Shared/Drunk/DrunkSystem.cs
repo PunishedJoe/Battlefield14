@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Speech.EntitySystems;
 using Content.Shared.StatusEffect;
 using Content.Shared.Traits.Assorted;

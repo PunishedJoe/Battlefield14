@@ -25,7 +25,7 @@ public sealed class PanicBunkerCommand : LocalizedCommands
     {
         if (args.Length > 1)
         {
-            shell.WriteError(Loc.GetString("shell-need-between-arguments",("lower", 0), ("upper", 1)));
+            shell.WriteError(Robust.Shared.Localization.Loc.GetString("shell-need-between-arguments",("lower", 0), ("upper", 1)));
             return null;
         }
 
@@ -38,7 +38,7 @@ public sealed class PanicBunkerCommand : LocalizedCommands
 
         if (args.Length == 1 && !bool.TryParse(args[0], out enabled))
         {
-            shell.WriteError(Loc.GetString("shell-argument-must-be-boolean"));
+            shell.WriteError(Robust.Shared.Localization.Loc.GetString("shell-argument-must-be-boolean"));
             return null;
         }
 
@@ -144,13 +144,13 @@ public sealed class PanicBunkerMinAccountAgeCommand : LocalizedCommands
 
         if (args.Length > 1)
         {
-            shell.WriteError(Loc.GetString("shell-need-between-arguments",("lower", 0), ("upper", 1)));
+            shell.WriteError(Robust.Shared.Localization.Loc.GetString("shell-need-between-arguments",("lower", 0), ("upper", 1)));
             return;
         }
 
         if (!int.TryParse(args[0], out var minutes))
         {
-            shell.WriteError(Loc.GetString("shell-argument-must-be-number"));
+            shell.WriteError(Robust.Shared.Localization.Loc.GetString("shell-argument-must-be-number"));
             return;
         }
 
@@ -176,13 +176,13 @@ public sealed class PanicBunkerMinOverallMinutesCommand : LocalizedCommands
 
         if (args.Length > 1)
         {
-            shell.WriteError(Loc.GetString("shell-need-between-arguments",("lower", 0), ("upper", 1)));
+            shell.WriteError(Robust.Shared.Localization.Loc.GetString("shell-need-between-arguments",("lower", 0), ("upper", 1)));
             return;
         }
 
         if (!int.TryParse(args[0], out var minutes))
         {
-            shell.WriteError(Loc.GetString("shell-argument-must-be-number"));
+            shell.WriteError(Robust.Shared.Localization.Loc.GetString("shell-argument-must-be-number"));
             return;
         }
 

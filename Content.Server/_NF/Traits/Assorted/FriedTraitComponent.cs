@@ -1,6 +1,6 @@
+using Content.Shared.Serialization.Prototype;
 using System.Numerics;
 using Content.Shared.Nyanotrasen.Kitchen.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server._NF.Traits.Assorted;
 

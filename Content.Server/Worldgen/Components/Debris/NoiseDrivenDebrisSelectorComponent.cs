@@ -1,8 +1,8 @@
-﻿using Content.Server.Worldgen.Prototypes;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Server.Worldgen.Prototypes;
 using Content.Server.Worldgen.Systems.Debris;
 using Content.Server.Worldgen.Tools;
 using Content.Shared.Storage;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Worldgen.Components.Debris;
 

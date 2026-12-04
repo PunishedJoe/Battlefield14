@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Numerics;
 using Content.Server.Body.Components;
 using Content.Server.Construction;

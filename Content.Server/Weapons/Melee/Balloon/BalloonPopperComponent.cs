@@ -1,6 +1,6 @@
-﻿using Content.Shared.Tag;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Tag;
 using Robust.Shared.Audio;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Weapons.Melee.Balloon;
 

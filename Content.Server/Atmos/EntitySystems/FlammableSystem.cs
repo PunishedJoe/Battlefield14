@@ -1,3 +1,4 @@
+using Content.Server.Timers;
 using Content.Server.Administration.Logs;
 using Content.Server.Atmos.Components;
 using Content.Server.IgnitionSource;
@@ -34,6 +35,7 @@ namespace Content.Server.Atmos.EntitySystems
 {
     public sealed class FlammableSystem : EntitySystem
     {
+        [Dependency] private readonly EntityTimerSystem _entityTimers = default!;
         [Dependency] private readonly ActionBlockerSystem _actionBlockerSystem = default!;
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
         [Dependency] private readonly StunSystem _stunSystem = default!;
@@ -396,8 +398,7 @@ namespace Content.Server.Atmos.EntitySystems
             // goob edit - stunmeta
             _stunSystem.TryKnockdown(uid, TimeSpan.FromSeconds(2f), true);
 
-            // TODO FLAMMABLE: Make this not use TimerComponent...
-            uid.SpawnTimer(2000, () =>
+            _entityTimers.Start(uid, TimeSpan.FromSeconds(2), () =>
             {
                 flammable.Resisting = false;
                 flammable.FireStacks -= 1f;

@@ -1,6 +1,6 @@
-﻿using Content.Server.Worldgen.Systems.Biomes;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Server.Worldgen.Systems.Biomes;
 using Content.Server.Worldgen.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
 
 namespace Content.Server.Worldgen.Components;
 

@@ -19,7 +19,7 @@ public sealed class ChemicalSmokeSystem : EntitySystem
     [Dependency] private readonly SmokeSystem _smokeSystem = default!;
     [Dependency] private readonly TriggerSystem _triggerSystem = default!;
     [Dependency] private readonly TransformSystem _transformSystem = default!;
-    [Dependency] private readonly IMapManager _mapManager = default!;
+    [Dependency] private readonly SharedMapSystem _mapManager = default!;
     [Dependency] private readonly SpreaderSystem _spreader = default!;
 
     public override void Initialize()
@@ -80,7 +80,7 @@ public sealed class ChemicalSmokeSystem : EntitySystem
         
         // Check if we're on a valid grid
         if (!_mapManager.TryFindGridAt(mapCoords, out _, out var grid) ||
-            !grid.TryGetTileRef(xform.Coordinates, out var tileRef) ||
+            !_mapManager.TryGetTileRef(grid.Owner, grid, xform.Coordinates, out var tileRef) ||
             tileRef.Tile.IsEmpty)
         {
             return;
@@ -89,7 +89,7 @@ public sealed class ChemicalSmokeSystem : EntitySystem
         if (_spreader.RequiresFloorToSpread(component.SmokePrototype.ToString()) && tileRef.Tile.IsSpace())
             return;
 
-        var coords = grid.MapToGrid(mapCoords);
+        var coords = _mapManager.MapToGrid(grid.Owner, mapCoords);
         var smokeEntity = Spawn(component.SmokePrototype, coords.SnapToGrid());
         
         if (!TryComp<SmokeComponent>(smokeEntity, out var smokeComp))

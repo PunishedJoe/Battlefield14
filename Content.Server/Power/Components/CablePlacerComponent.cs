@@ -1,5 +1,5 @@
+using Content.Shared.Serialization.Prototype;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 using Content.Shared.Power;
 
 namespace Content.Server.Power.Components

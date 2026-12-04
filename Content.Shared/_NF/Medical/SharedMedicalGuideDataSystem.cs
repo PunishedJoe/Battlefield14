@@ -16,7 +16,6 @@ public abstract class SharedMedicalGuideDataSystem : EntitySystem
 [Serializable, NetSerializable]
 public sealed class MedicalGuideRegistryChangedEvent : EntityEventArgs
 {
-    [DataField]
     public List<MedicalGuideEntry> Changeset;
 
     public MedicalGuideRegistryChangedEvent(List<MedicalGuideEntry> changeset)
@@ -53,7 +52,7 @@ public partial struct MedicalGuideEntry
     }
 }
 
-[Serializable, NetSerializable]
+[DataDefinition, Serializable, NetSerializable]
 public sealed partial class MedicalRecipeData
 {
     [DataField]
@@ -69,7 +68,12 @@ public sealed partial class MedicalRecipeData
     /// <summary>
     ///     A string used to distinguish different sources. Typically the name of the related entity.
     /// </summary>
-    public string Identitier;
+    [DataField]
+    public string Identitier = string.Empty;
+
+    private MedicalRecipeData()
+    {
+    }
 
     public MedicalRecipeData(FoodRecipePrototype proto)
     {

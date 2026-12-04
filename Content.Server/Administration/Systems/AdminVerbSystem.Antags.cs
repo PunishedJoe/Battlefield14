@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Administration.Commands;
 using Content.Server.Antag;
 using Content.Server.GameTicking.Rules.Components;

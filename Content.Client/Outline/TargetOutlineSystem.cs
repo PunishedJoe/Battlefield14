@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Numerics;
 using Content.Shared.Interaction;
 using Content.Shared.Whitelist;

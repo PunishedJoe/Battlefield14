@@ -34,7 +34,7 @@ namespace Content.Server.Engineering.EntitySystems
                 return;
             if (!TryComp<MapGridComponent>(_transform.GetGrid(args.ClickLocation), out var grid))
                 return;
-            if (!grid.TryGetTileRef(args.ClickLocation, out var tileRef))
+            if (!EntitySystem.Get<SharedMapSystem>().TryGetTileRef(grid.Owner, grid, args.ClickLocation, out var tileRef))
                 return;
 
             bool IsTileClear()

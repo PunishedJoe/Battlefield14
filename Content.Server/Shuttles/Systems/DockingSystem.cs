@@ -19,7 +19,6 @@ namespace Content.Server.Shuttles.Systems
 {
     public sealed partial class DockingSystem : SharedDockingSystem
     {
-        [Dependency] private readonly IMapManager _mapManager = default!;
         [Dependency] private readonly SharedMapSystem _mapSystem = default!;
         [Dependency] private readonly DoorSystem _doorSystem = default!;
         [Dependency] private readonly EntityLookupSystem _lookup = default!;
@@ -48,7 +47,6 @@ namespace Content.Server.Shuttles.Systems
             SubscribeLocalEvent<DockingComponent, ComponentStartup>(OnStartup);
             SubscribeLocalEvent<DockingComponent, ComponentShutdown>(OnShutdown);
             SubscribeLocalEvent<DockingComponent, AnchorStateChangedEvent>(OnAnchorChange);
-            SubscribeLocalEvent<DockingComponent, ReAnchorEvent>(OnDockingReAnchor);
 
             SubscribeLocalEvent<DockingComponent, BeforeDoorAutoCloseEvent>(OnAutoClose);
 
@@ -190,15 +188,40 @@ namespace Content.Server.Shuttles.Systems
             }
         }
 
+        private readonly HashSet<EntityUid> _anchorChanges = new();
+
         private void OnAnchorChange(Entity<DockingComponent> entity, ref AnchorStateChangedEvent args)
         {
-            if (!args.Anchored)
+            if (args.Detaching)
             {
+                _anchorChanges.Remove(entity.Owner);
                 Undock(entity);
+            }
+            else if (!args.Anchored && entity.Comp.Docked)
+            {
+                // A grid split unanchors and reanchors in the same operation.
+                _anchorChanges.Add(entity.Owner);
             }
         }
 
-        private void OnDockingReAnchor(Entity<DockingComponent> entity, ref ReAnchorEvent args)
+        public override void Update(float frameTime)
+        {
+            base.Update(frameTime);
+
+            foreach (var uid in _anchorChanges.ToArray())
+            {
+                _anchorChanges.Remove(uid);
+                if (!TryComp<DockingComponent>(uid, out var dock) || !dock.Docked)
+                    continue;
+
+                if (Transform(uid).Anchored)
+                    RefreshDockingJoint((uid, dock));
+                else
+                    Undock((uid, dock));
+            }
+        }
+
+        private void RefreshDockingJoint(Entity<DockingComponent> entity)
         {
             var uid = entity.Owner;
             var component = entity.Comp;

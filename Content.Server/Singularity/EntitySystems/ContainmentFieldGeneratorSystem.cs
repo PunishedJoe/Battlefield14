@@ -33,16 +33,29 @@ public sealed class ContainmentFieldGeneratorSystem : EntitySystem
         SubscribeLocalEvent<ContainmentFieldGeneratorComponent, ExaminedEvent>(OnExamine);
         SubscribeLocalEvent<ContainmentFieldGeneratorComponent, ActivateInWorldEvent>(OnActivate);
         SubscribeLocalEvent<ContainmentFieldGeneratorComponent, AnchorStateChangedEvent>(OnAnchorChanged);
-        SubscribeLocalEvent<ContainmentFieldGeneratorComponent, ReAnchorEvent>(OnReanchorEvent);
         SubscribeLocalEvent<ContainmentFieldGeneratorComponent, UnanchorAttemptEvent>(OnUnanchorAttempt);
         SubscribeLocalEvent<ContainmentFieldGeneratorComponent, ComponentRemove>(OnComponentRemoved);
         SubscribeLocalEvent<ContainmentFieldGeneratorComponent, EventHorizonAttemptConsumeEntityEvent>(PreventBreach);
         SubscribeLocalEvent<ContainmentFieldGeneratorComponent, MapInitEvent>(OnMapInit);
     }
 
+    private readonly HashSet<EntityUid> _anchorChanges = new();
+
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
+
+        foreach (var uid in _anchorChanges.ToArray())
+        {
+            _anchorChanges.Remove(uid);
+            if (!TryComp<ContainmentFieldGeneratorComponent>(uid, out var changed))
+                continue;
+
+            if (Transform(uid).Anchored)
+                GridCheck((uid, changed));
+            else
+                RemoveConnections((uid, changed));
+        }
 
         var query = EntityQueryEnumerator<ContainmentFieldGeneratorComponent>();
         while (query.MoveNext(out var uid, out var generator))
@@ -112,13 +125,7 @@ public sealed class ContainmentFieldGeneratorSystem : EntitySystem
 
     private void OnAnchorChanged(Entity<ContainmentFieldGeneratorComponent> generator, ref AnchorStateChangedEvent args)
     {
-        if (!args.Anchored)
-            RemoveConnections(generator);
-    }
-
-    private void OnReanchorEvent(Entity<ContainmentFieldGeneratorComponent> generator, ref ReAnchorEvent args)
-    {
-        GridCheck(generator);
+        _anchorChanges.Add(generator.Owner);
     }
 
     private void OnUnanchorAttempt(EntityUid uid, ContainmentFieldGeneratorComponent component,

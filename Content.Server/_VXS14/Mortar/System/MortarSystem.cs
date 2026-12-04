@@ -39,7 +39,7 @@ namespace Content.Server._VXS14.Mortar
         [Dependency] private readonly IPlayerManager _playerManager = default!;
         [Dependency] private readonly SharedAudioSystem _audioSystem = default!;
         [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
-        [Dependency] private readonly IMapManager _mapManager = default!;
+        [Dependency] private readonly SharedMapSystem _mapManager = default!;
         [Dependency] private readonly SharedPopupSystem _popup = default!;
 
         public override void Initialize()

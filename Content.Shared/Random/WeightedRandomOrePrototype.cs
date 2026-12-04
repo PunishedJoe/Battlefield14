@@ -1,6 +1,6 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Mining;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
 
 namespace Content.Shared.Random;
 

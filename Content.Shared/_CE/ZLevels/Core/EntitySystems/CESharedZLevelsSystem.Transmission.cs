@@ -58,7 +58,7 @@ public abstract partial class CESharedZLevelsSystem
             if (!TryMapOffset(sourceMapUid, boundaryOffset, out var boundaryMap))
                 continue;
 
-            if (_mapManager.TryFindGridAt(boundaryMap.Owner, worldPos, out var gridUid, out var grid)
+            if (_map.TryFindGridAt(boundaryMap.Owner, worldPos, out var gridUid, out var grid)
                 && _map.TryGetTileRef(gridUid, grid, worldPos, out var tileRef))
             {
                 // Empty tiles (holes, atriums, stairwells) are openings and let light/sound through.

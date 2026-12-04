@@ -1,5 +1,5 @@
-﻿using Robust.Shared.GameStates;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+﻿using Content.Shared.Serialization.Prototype;
+using Robust.Shared.GameStates;
 
 namespace Content.Shared.NameIdentifier;
 

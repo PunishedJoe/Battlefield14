@@ -1,5 +1,5 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Stacks;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Shared._NF.Contraband.Components;
 

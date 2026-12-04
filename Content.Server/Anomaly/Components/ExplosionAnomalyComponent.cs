@@ -1,5 +1,5 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Explosion;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Anomaly.Components;
 

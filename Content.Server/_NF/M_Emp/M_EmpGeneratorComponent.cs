@@ -1,7 +1,7 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Radio;
 using Content.Shared._NF.M_Emp;
 using Robust.Shared.GameStates;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 using Content.Shared.DeviceLinking;
 
 namespace Content.Server._NF.M_Emp
@@ -95,7 +95,7 @@ namespace Content.Server._NF.M_Emp
     }
 
     [CopyByRef, DataRecord]
-    public record struct GeneratorState(GeneratorStateType StateType, TimeSpan Until)
+    public partial record struct GeneratorState(GeneratorStateType StateType, TimeSpan Until)
     {
         public static readonly GeneratorState Inactive = new (GeneratorStateType.Inactive, TimeSpan.Zero);
     };

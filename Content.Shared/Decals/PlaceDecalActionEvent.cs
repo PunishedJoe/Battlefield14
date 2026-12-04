@@ -1,5 +1,5 @@
-﻿using Content.Shared.Actions;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Actions;
 
 namespace Content.Shared.Decals;
 

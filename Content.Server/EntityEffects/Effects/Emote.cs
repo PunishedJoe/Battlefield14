@@ -1,10 +1,10 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Chat.Systems;
 using Content.Shared.Chat; // Einstein Engines - Language
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.EntityEffects;
 using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.EntityEffects.Effects;
 

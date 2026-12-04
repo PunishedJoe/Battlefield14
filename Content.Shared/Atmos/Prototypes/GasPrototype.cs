@@ -1,6 +1,6 @@
-﻿using Content.Shared.Chemistry.Reagent;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Chemistry.Reagent;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Shared.Atmos.Prototypes
 {

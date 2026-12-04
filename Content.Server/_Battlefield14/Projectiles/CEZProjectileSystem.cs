@@ -17,7 +17,6 @@ public sealed class CEZProjectileSystem : EntitySystem
 
     private const float MaxTransitionLateralOffset = 1.5f;
 
-    [Dependency] private readonly IMapManager _mapManager = default!;
     [Dependency] private readonly SharedMapSystem _map = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly ITileDefinitionManager _tileDef = default!;
@@ -131,8 +130,8 @@ public sealed class CEZProjectileSystem : EntitySystem
     {
         openingPoint = default;
 
-        if (!_mapManager.TryFindGridAt(mapUid, to, out var gridUid, out var grid) &&
-            !_mapManager.TryFindGridAt(mapUid, from, out gridUid, out grid))
+        if (!_map.TryFindGridAt(mapUid, to, out var gridUid, out var grid) &&
+            !_map.TryFindGridAt(mapUid, from, out gridUid, out grid))
             return false;
 
         var startTile = _map.WorldToTile(gridUid, grid, from);
@@ -180,7 +179,7 @@ public sealed class CEZProjectileSystem : EntitySystem
 
     private bool IsOpeningAt(EntityUid mapUid, Vector2 pos)
     {
-        if (!_mapManager.TryFindGridAt(mapUid, pos, out var gridUid, out var grid))
+        if (!_map.TryFindGridAt(mapUid, pos, out var gridUid, out var grid))
             return true;
 
         return IsOpeningTile(gridUid, grid, _map.WorldToTile(gridUid, grid, pos));

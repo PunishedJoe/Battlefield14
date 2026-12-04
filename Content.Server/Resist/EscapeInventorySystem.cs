@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Popups;
 using Content.Shared.Storage.Components;
 using Content.Shared.Storage;

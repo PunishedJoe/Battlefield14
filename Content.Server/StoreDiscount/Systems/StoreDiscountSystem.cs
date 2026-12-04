@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using Content.Server.Store.Systems;

@@ -1,6 +1,6 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Nyanotrasen.Kitchen.Components;
 using Content.Shared.Nyanotrasen.Kitchen.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Nyanotrasen.Kitchen.Components
 {

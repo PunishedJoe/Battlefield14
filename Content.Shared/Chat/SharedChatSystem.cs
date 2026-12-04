@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Collections.Frozen;
 using Content.Shared._Starlight.CollectiveMind; // Goobstation - Starlight collective mind port
 using System.Text.RegularExpressions;

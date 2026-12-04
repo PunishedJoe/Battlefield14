@@ -23,7 +23,7 @@ namespace Content.Server.Shuttles.Systems;
 /// </summary>
 public sealed class FTLAntiCollisionSystem : EntitySystem
 {
-    [Dependency] private readonly IMapManager _mapManager = default!;
+    [Dependency] private readonly SharedMapSystem _mapManager = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly ShuttleSystem _shuttle = default!;
@@ -88,9 +88,12 @@ public sealed class FTLAntiCollisionSystem : EntitySystem
 
         // Find nearby grids
         var nearbyGrids = new List<(EntityUid Entity, float Distance)>();
-        foreach (var otherGrid in _mapManager.FindGridsIntersecting(mapId, new Box2(
+        var intersectingGrids = new List<Entity<MapGridComponent>>();
+        var bounds = new Box2(
             shuttlePosition - new Vector2(range, range),
-            shuttlePosition + new Vector2(range, range))))
+            shuttlePosition + new Vector2(range, range));
+        _mapManager.FindGridsIntersecting(mapId, bounds, ref intersectingGrids, approx: false);
+        foreach (var otherGrid in intersectingGrids)
         {
             // Skip self
             if (otherGrid.Owner == shuttle)
@@ -205,9 +208,12 @@ public sealed class FTLAntiCollisionSystem : EntitySystem
         var checkSize = shipSize + MinimumSafeDistance;
 
         // Check for grids in the area
-        foreach (var otherGrid in _mapManager.FindGridsIntersecting(mapId, new Box2(
+        var intersectingGrids = new List<Entity<MapGridComponent>>();
+        var bounds = new Box2(
             position - new Vector2(checkSize, checkSize),
-            position + new Vector2(checkSize, checkSize))))
+            position + new Vector2(checkSize, checkSize));
+        _mapManager.FindGridsIntersecting(mapId, bounds, ref intersectingGrids, approx: false);
+        foreach (var otherGrid in intersectingGrids)
         {
             // Skip self
             if (otherGrid.Owner == shuttle)

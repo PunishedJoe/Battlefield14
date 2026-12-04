@@ -126,10 +126,10 @@ namespace Content.Client.Paper.UI
                     Texture = backgroundImage,
                     TextureScale = visuals.BackgroundScale,
                     Mode = backgroundImageMode,
-                    PatchMarginLeft = backgroundPatchMargin.Left,
-                    PatchMarginBottom = backgroundPatchMargin.Bottom,
-                    PatchMarginRight = backgroundPatchMargin.Right,
-                    PatchMarginTop = backgroundPatchMargin.Top
+                    PatchMarginLeft = backgroundPatchMargin.X,
+                    PatchMarginBottom = backgroundPatchMargin.Y,
+                    PatchMarginRight = backgroundPatchMargin.Z,
+                    PatchMarginTop = backgroundPatchMargin.W
                 };
 
             }
@@ -147,8 +147,8 @@ namespace Content.Client.Paper.UI
             }
 
             HeaderImage.ModulateSelfOverride = visuals.HeaderImageModulate;
-            HeaderImage.Margin = new Thickness(visuals.HeaderMargin.Left, visuals.HeaderMargin.Top,
-                    visuals.HeaderMargin.Right, visuals.HeaderMargin.Bottom);
+            HeaderImage.Margin = new Thickness(visuals.HeaderMargin.X, visuals.HeaderMargin.W,
+                    visuals.HeaderMargin.Z, visuals.HeaderMargin.Y);
 
 
             PaperContent.ModulateSelfOverride = visuals.ContentImageModulate;
@@ -170,8 +170,8 @@ namespace Content.Client.Paper.UI
             }
 
             PaperContent.Margin = new Thickness(
-                    visuals.ContentMargin.Left, visuals.ContentMargin.Top,
-                    visuals.ContentMargin.Right, visuals.ContentMargin.Bottom);
+                    visuals.ContentMargin.X, visuals.ContentMargin.W,
+                    visuals.ContentMargin.Z, visuals.ContentMargin.Y);
 
             if (visuals.MaxWritableArea != null)
             {

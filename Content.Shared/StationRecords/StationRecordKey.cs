@@ -6,13 +6,14 @@ namespace Content.Shared.StationRecords;
 /// This refers to both the id and station. This is suitable for an access reader field etc,
 /// but when you already know the station just store the id itself.
 /// </summary>
-public readonly struct StationRecordKey : IEquatable<StationRecordKey>
+[DataDefinition]
+public readonly partial struct StationRecordKey : IEquatable<StationRecordKey>
 {
     [DataField]
-    public readonly uint Id;
+    public uint Id { get; private init; }
 
     [DataField("station")]
-    public readonly EntityUid OriginStation;
+    public EntityUid OriginStation { get; private init; }
 
     public static StationRecordKey Invalid = default;
 

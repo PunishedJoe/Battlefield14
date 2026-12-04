@@ -72,7 +72,7 @@ public sealed class BluespaceCargoRule : StationEventSystem<BluespaceCargoRuleCo
             // don't spawn inside of solid objects
             var physQuery = GetEntityQuery<PhysicsComponent>();
             var valid = true;
-            foreach (var ent in gridComp.GetAnchoredEntities(tile))
+            foreach (var ent in EntitySystem.Get<SharedMapSystem>().GetAnchoredEntities(gridComp.Owner, gridComp, tile))
             {
                 if (!physQuery.TryGetComponent(ent, out var body))
                     continue;
@@ -92,7 +92,7 @@ public sealed class BluespaceCargoRule : StationEventSystem<BluespaceCargoRuleCo
                 continue;
             }
 
-            targetCoords = gridComp.GridTileToLocal(tile);
+            targetCoords = EntitySystem.Get<SharedMapSystem>().GridTileToLocal(gridComp.Owner, gridComp, tile);
             break;
         }
 

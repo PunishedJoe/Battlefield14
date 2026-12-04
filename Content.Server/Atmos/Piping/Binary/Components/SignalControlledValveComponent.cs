@@ -1,6 +1,6 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Atmos.Piping.Binary.EntitySystems;
 using Content.Shared.DeviceLinking;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Atmos.Piping.Binary.Components;
 

@@ -1,3 +1,4 @@
+using Content.Shared.Appearance;
 using System.Numerics;
 using Robust.Server.GameObjects;
 using Robust.Shared.Physics;

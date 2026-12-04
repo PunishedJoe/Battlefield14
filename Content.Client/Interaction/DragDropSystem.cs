@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Numerics;
 using Content.Client.CombatMode;
 using Content.Client.Gameplay;

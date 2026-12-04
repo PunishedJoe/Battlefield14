@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Administration.Logs;
 using Content.Server.Atmos.Components; // Mono
 using Content.Server.Atmos.EntitySystems; // Mono

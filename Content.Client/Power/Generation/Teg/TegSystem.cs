@@ -1,4 +1,5 @@
-﻿using Content.Client.Examine;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Client.Examine;
 using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 

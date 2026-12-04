@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Diagnostics.CodeAnalysis;
 using Content.Shared.Alert;
 using Content.Shared.Damage;

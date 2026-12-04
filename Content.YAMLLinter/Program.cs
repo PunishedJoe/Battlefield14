@@ -74,6 +74,7 @@ namespace Content.YAMLLinter
             RobustIntegrationTest.IntegrationInstance instance)
         {
             var protoMan = instance.ResolveDependency<IPrototypeManager>();
+            var reflection = instance.ResolveDependency<IReflectionManager>();
             Dictionary<string, HashSet<ErrorNode>> yamlErrors = default!;
             List<string> fieldErrors = default!;
 
@@ -100,6 +101,8 @@ namespace Content.YAMLLinter
                 }
 
                 fieldErrors = protoMan.ValidateStaticFields(prototypes);
+                foreach (var type in reflection.FindAllTypes())
+                    fieldErrors.AddRange(PrototypeStringValidation.ValidateFields(type, prototypes));
             });
 
             return (yamlErrors, fieldErrors);

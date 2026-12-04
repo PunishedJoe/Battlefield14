@@ -1,5 +1,5 @@
-﻿using Content.Shared.Chat.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Chat.Prototypes;
 
 namespace Content.Server.Mobs;
 
