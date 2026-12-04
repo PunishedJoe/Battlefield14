@@ -1,0 +1,15 @@
+- type: entity
+  parent: MarkerBase
+  id: BF14SpawnerClothingOuterBombVestCorn
+  name: corn vest spawner
+  components:
+  - type: Sprite
+    layers:
+      - state: red
+      - sprite: _Battlefield14/Clothing/OuterClothing/Misc/cornvest.rsi
+        state: icon
+  - type: RandomSpawner
+    offset: 0
+    prototypes:
+      - ClothingOuterBombVestCorn
+    chance: 1
