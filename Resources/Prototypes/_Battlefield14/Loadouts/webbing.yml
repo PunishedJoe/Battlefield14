@@ -1,0 +1,42 @@
+#region Dump pouch
+
+- type: loadout
+  id: LoadoutWebbingDumpPouch
+  equipment:
+    webbing: BF14ClothingWebbingDumpPouchBlack
+
+- type: loadout
+  id: LoadoutWebbingDumpPouchFilledUSP45
+  name: "dump pouch (USP45 magazines)"
+  equipment:
+    webbing: BF14ClothingWebbingDumpPouchBlackFilledUSP45
+
+#region Webbing vest
+
+- type: loadout
+  id: LoadoutWebbingVestBlack
+  equipment:
+    webbing: BF14ClothingWebbingVestBlack
+
+- type: loadout
+  id: LoadoutWebbingVestWhite
+  equipment:
+    webbing: BF14ClothingWebbingVestWhite
+
+- type: loadout
+  id: LoadoutWebbingVestBlackFilledGlowsticksBlue
+  name: "webbing vest (blue glowsticks)"
+  equipment:
+    webbing: BF14ClothingWebbingVestBlackFilledGlowsticksBlue
+
+- type: loadout
+  id: LoadoutWebbingVestBlackFilledGlowsticksRed
+  name: "webbing vest (red glowsticks)"
+  equipment:
+    webbing: BF14ClothingWebbingVestBlackFilledGlowsticksRed
+
+- type: loadout
+  id: LoadoutWebbingVestBlackFilledGlowsticksGreen
+  name: "webbing vest (green glowsticks)"
+  equipment:
+    webbing: BF14ClothingWebbingVestBlackFilledGlowsticksGreen

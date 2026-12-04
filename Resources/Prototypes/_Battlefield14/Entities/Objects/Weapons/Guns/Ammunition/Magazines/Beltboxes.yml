@@ -1,7 +1,7 @@
 - type: entity
   parent: BaseItem
   id: MagazineBeltBoxM249
-  name: "M249 belt box (5.56x45mm)"
+  name: "M249 belt box"
   description: A big box that has a belt in it, for 5.56x45 millimeter ammo.
   components:
   - type: Tag
@@ -30,11 +30,16 @@
     steps: 3
     zeroVisible: false
   - type: Appearance
+  - type: ExtendDescription
+    descriptionList:
+      - description: Feeds 5.56x45mm.
+        color: white
+        requireDetailRange: false
 
 - type: entity
   parent: MagazineBeltBoxMK48
   id: MagazineBeltBoxM240
-  name: "M240 belt box (7.62x51mm)"
+  name: "M240 belt box"
   description: A big box that has a belt in it, for 7.62x51 millimeter ammo.
   components:
   - type: Tag
@@ -52,11 +57,14 @@
       - description: Uses a MAG 58 pattern attachment system.
         color: "#4f94ad"
         requireDetailRange: true
+      - description: Feeds 7.62x51mm.
+        color: white
+        requireDetailRange: false
 
 - type: entity
   parent: BaseItem
   id: MagazineBeltBoxMK48
-  name: "MK 48 belt box (7.62x51mm)"
+  name: "MK 48 belt box"
   description: A big box that has a belt in it, for 7.62x51 millimeter ammo.
   components:
   - type: Tag
@@ -90,11 +98,14 @@
       - description: Uses a maximi pattern attachment system.
         color: "#4f94ad"
         requireDetailRange: true
+      - description: Feeds 7.62x51mm.
+        color: white
+        requireDetailRange: false
 
 - type: entity
   parent: MagazineBeltBoxM240
   id: MagazineBeltBoxM60
-  name: "M60 belt box (7.62x51mm)"
+  name: "M60 belt box"
   components:
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/BeltBoxes/M60.rsi
@@ -106,11 +117,14 @@
       - description: Uses an M60 pattern attachment system.
         color: "#4f94ad"
         requireDetailRange: true
+      - description: Feeds 7.62x51mm.
+        color: white
+        requireDetailRange: false
 
 - type: entity
   parent: BaseItem
   id: MagazineBeltBoxMG3
-  name: "MG3 belt box (7.62x51mm)"
+  name: "MG3 belt box"
   description: A big box that has a belt in it, for 7.62x51 millimeter ammo.
   components:
   - type: Item
@@ -139,11 +153,16 @@
     tags:
       - MagazineBeltBoxMG3
   - type: Appearance
+  - type: ExtendDescription
+    descriptionList:
+      - description: Feeds 7.62x51mm.
+        color: white
+        requireDetailRange: false
 
 - type: entity
   parent: MagazineBeltBoxMG3
   id: MagazineBeltBoxMG3Short
-  name: "MG3 drum (7.62x51mm)"
+  name: "MG3 drum"
   description: A big circular drum that has a belt in it, for 7.62x51 millimeter ammo.
   components:
   - type: Item
@@ -160,7 +179,7 @@
 - type: entity
   parent: MagazineBeltBoxMG3Short
   id: MagazineBeltBoxBonesaw
-  name: "bonesaw drum (7.92x57mm)"
+  name: "bonesaw drum"
   description: A big circular drum that has a belt in it, for 7.92x57 millimeter ammo.
   components:
   - type: Tag
@@ -175,11 +194,16 @@
       tags:
         - BF_CartridgeRifle792x57
     capacity: 50
+  - type: ExtendDescription
+    descriptionList:
+      - description: Feeds 7.92x57mm.
+        color: white
+        requireDetailRange: false
 
 - type: entity
   parent: BaseItem
   id: MagazineBeltBoxPKM
-  name: "PKM belt box (7.62x54mmR)"
+  name: "PKM belt box"
   description: A big box that has a belt in it, for 7.62x54 millimeter rimmed ammo.
   components:
   - type: Tag
@@ -208,11 +232,16 @@
     steps: 3
     zeroVisible: false
   - type: Appearance
+  - type: ExtendDescription
+    descriptionList:
+      - description: Feeds 7.62x54mmR.
+        color: white
+        requireDetailRange: false
 
 - type: entity
   parent: BaseItem
   id: MagazineBeltRP46
-  name: "RP-46 belt (7.62x54mmR)"
+  name: "RP-46 belt"
   description: A long, 50 round belt for the RP-46 machinegun, you better not lose it because you wont find a new one.
   components:
   - type: Tag
@@ -239,6 +268,11 @@
     steps: 14
     zeroVisible: false
   - type: Appearance
+  - type: ExtendDescription
+    descriptionList:
+      - description: Feeds 7.62x54mmR.
+        color: white
+        requireDetailRange: false
 
 #region misc
 

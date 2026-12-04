@@ -1,0 +1,43 @@
+#region Dump pouch
+
+- type: entity
+  parent: BF14ClothingWebbingDumpPouchBlack
+  id: BF14ClothingWebbingDumpPouchBlackFilledUSP45
+  suffix: Filled, USP45
+  components:
+  - type: StorageFill
+    contents:
+    - id: MagazinePistolUSP45
+      amount: 3
+
+#region Webbing vest
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlack
+  id: BF14ClothingWebbingVestBlackFilledGlowsticksBlue
+  suffix: Filled, glowsticks, blue
+  components:
+  - type: StorageFill
+    contents:
+    - id: GlowstickBlue
+      amount: 10
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlack
+  id: BF14ClothingWebbingVestBlackFilledGlowsticksRed
+  suffix: Filled, glowsticks, red
+  components:
+  - type: StorageFill
+    contents:
+    - id: GlowstickRed
+      amount: 10
+
+- type: entity
+  parent: BF14ClothingWebbingVestBlack
+  id: BF14ClothingWebbingVestBlackFilledGlowsticksGreen
+  suffix: Filled, glowsticks, green
+  components:
+  - type: StorageFill
+    contents:
+    - id: GlowstickBase
+      amount: 10
