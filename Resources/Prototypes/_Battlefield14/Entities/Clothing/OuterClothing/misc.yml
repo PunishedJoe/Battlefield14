@@ -102,6 +102,8 @@
     sprintModifier: 0.75
   - type: HeldSpeedModifier
 
+#region bomb vests
+
 - type: entity
   parent: ClothingOuterBase
   id: ClothingOuterBombVest

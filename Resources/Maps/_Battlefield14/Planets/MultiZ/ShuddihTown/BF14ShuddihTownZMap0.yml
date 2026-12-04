@@ -53807,19 +53807,13 @@ entities:
     - type: Transform
       pos: 6.369127,29.463451
       parent: 2
-- proto: ClothingOuterBombVestCorn
+- proto: BF14SpawnerClothingOuterBombVestCorn
   entities:
   - uid: 2245
     components:
     - type: Transform
       pos: -15.417009,7.565893
       parent: 2
-    - type: DeviceLinkSink
-      ports:
-      - Trigger
-    - type: ContainerContainer
-      containers:
-        item: !type:ContainerSlot {}
 - proto: ClothingOuterCoatBomber
   entities:
   - uid: 740
