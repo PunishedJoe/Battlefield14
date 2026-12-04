@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Client.UserInterface.Controls;
 using Content.Shared.Access.Systems;
 using Content.Shared.Administration;

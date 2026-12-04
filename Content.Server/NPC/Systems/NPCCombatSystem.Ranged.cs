@@ -218,7 +218,7 @@ public sealed partial class NPCCombatSystem
 
             if (_mapManager.TryFindGridAt(xform.MapID, targetPos, out var gridUid, out var mapGrid))
             {
-                targetCordinates = new EntityCoordinates(gridUid, mapGrid.WorldToLocal(targetSpot));
+                targetCordinates = new EntityCoordinates(gridUid, EntitySystem.Get<SharedMapSystem>().WorldToLocal(mapGrid.Owner, mapGrid, targetSpot));
             }
             else
             {

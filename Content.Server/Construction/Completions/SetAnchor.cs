@@ -12,7 +12,11 @@ namespace Content.Server.Construction.Completions
         public void PerformAction(EntityUid uid, EntityUid? userUid, IEntityManager entityManager)
         {
             var transform = entityManager.GetComponent<TransformComponent>(uid);
-            transform.Anchored = Value;
+            var transformSystem = entityManager.System<SharedTransformSystem>();
+            if (Value)
+                transformSystem.AnchorEntity(uid, transform);
+            else
+                transformSystem.Unanchor(uid, transform);
         }
     }
 }

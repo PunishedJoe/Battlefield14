@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Client.Actions;
 using Content.Client.Items;
 using Content.Client.Message;

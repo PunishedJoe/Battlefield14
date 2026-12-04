@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Linq;
 using Content.Client.Message;
 using Content.Client.UserInterface.ControlExtensions;

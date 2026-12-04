@@ -1,4 +1,5 @@
-﻿using Content.Server.Actions;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Server.Actions;
 using Content.Server.Popups;
 using Content.Shared.Xenoarchaeology.XenoArtifacts;
 using Robust.Shared.Prototypes;

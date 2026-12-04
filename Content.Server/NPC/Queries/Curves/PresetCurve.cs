@@ -1,4 +1,4 @@
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+using Content.Shared.Serialization.Prototype;
 
 namespace Content.Server.NPC.Queries.Curves;
 

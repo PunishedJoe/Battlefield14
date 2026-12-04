@@ -1,6 +1,6 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Damage;
 using Content.Shared.Tools;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server._EinsteinEngines.Silicon.WeldingHealing
 {

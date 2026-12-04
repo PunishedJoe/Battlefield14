@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Linq;
 using System.Numerics;
 using System.Threading;

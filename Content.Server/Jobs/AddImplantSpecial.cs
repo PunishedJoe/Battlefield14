@@ -1,8 +1,8 @@
-﻿using Content.Shared.Implants;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Implants;
 using Content.Shared.Roles;
 using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
 
 namespace Content.Server.Jobs;
 

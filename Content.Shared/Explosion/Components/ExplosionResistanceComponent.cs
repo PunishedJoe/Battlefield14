@@ -1,5 +1,5 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Explosion.EntitySystems;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
 using Robust.Shared.GameStates;
 
 namespace Content.Shared.Explosion.Components;

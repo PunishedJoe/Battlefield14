@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Client.Gameplay;
 using Content.Client.Info;
 using Content.Shared.Guidebook;

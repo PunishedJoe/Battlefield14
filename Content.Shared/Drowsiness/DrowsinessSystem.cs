@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.StatusEffect;
 
 namespace Content.Shared.Drowsiness;

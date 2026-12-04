@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Linq;
 using Content.Shared.Roles;
 using Robust.Shared.Network;

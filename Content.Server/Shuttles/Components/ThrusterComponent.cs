@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Numerics;
 using Content.Server._NF.M_Emp;
 using Content.Server.Shuttles.Systems;
@@ -6,7 +7,6 @@ using Content.Shared.Damage;
 using Content.Shared.DeviceLinking; // Frontier
 using Robust.Shared.GameStates;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Shuttles.Components
 {

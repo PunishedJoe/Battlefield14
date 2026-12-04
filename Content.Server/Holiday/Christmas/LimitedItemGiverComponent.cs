@@ -1,6 +1,6 @@
-﻿using Content.Shared.Storage;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Storage;
 using Robust.Shared.Network;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Holiday.Christmas;
 

@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Linq;
 using Content.Server.Store.Systems;
 using Content.Server.StoreDiscount.Systems;

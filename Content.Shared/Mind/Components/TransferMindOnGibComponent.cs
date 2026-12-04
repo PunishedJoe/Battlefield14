@@ -1,5 +1,5 @@
-﻿using Content.Shared.Tag;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Tag;
 
 namespace Content.Shared.Mind.Components;
 

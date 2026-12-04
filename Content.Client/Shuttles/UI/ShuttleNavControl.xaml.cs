@@ -39,7 +39,7 @@ namespace Content.Client.Shuttles.UI;
 public partial class ShuttleNavControl : BaseShuttleControl // Mono
 {
     [Dependency] private readonly IGameTiming _timing = default!; // BF14
-    [Dependency] private readonly IMapManager _mapManager = default!;
+    private SharedMapSystem MapManager => EntitySystem.Get<SharedMapSystem>();
     [Dependency] private readonly IUserInterfaceManager _uiManager = default!;
     private readonly DetectionSystem _detection; // Mono
     private readonly StationSystem _station; // Frontier
@@ -499,7 +499,7 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
         shape.Set(buffer, segments + 2);
 
         var grids = new List<Entity<MapGridComponent>>();
-        _mapManager.FindGridsIntersecting(mapCenter.MapId, shape, new Transform(Vector2.Zero, 0f), ref grids, false, false);
+        MapManager.FindGridsIntersecting(mapCenter.MapId, shape, new Transform(Vector2.Zero, 0f), ref grids, false, false);
 
         foreach (var grid in grids)
         {
@@ -638,7 +638,7 @@ public partial class ShuttleNavControl : BaseShuttleControl // Mono
         var viewAABB = viewBounds.CalcBoundingBox();
 
         _grids.Clear();
-        _mapManager.FindGridsIntersecting(xform.MapID, new Box2(mapPos.Position - MaxRadarRangeVector, mapPos.Position + MaxRadarRangeVector), ref _grids, approx: true, includeMap: false);
+        MapManager.FindGridsIntersecting(xform.MapID, new Box2(mapPos.Position - MaxRadarRangeVector, mapPos.Position + MaxRadarRangeVector), ref _grids, approx: true, includeMap: false);
 
         // Mono edited: Frontier - collect blip location data outside foreach - more changes ahead
         _tempBlipDataList.Clear();

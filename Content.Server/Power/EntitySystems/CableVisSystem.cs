@@ -31,7 +31,7 @@ namespace Content.Server.Power.EntitySystems
                 return;
 
             var mask = WireVisDirFlags.None;
-            var tile = grid.TileIndicesFor(transform.Coordinates);
+            var tile = EntitySystem.Get<SharedMapSystem>().CoordinatesToTile(grid.Owner, grid, transform.Coordinates);
 
             foreach (var reachable in node.ReachableNodes)
             {
@@ -39,7 +39,7 @@ namespace Content.Server.Power.EntitySystems
                     continue;
 
                 var otherTransform = Transform(reachable.Owner);
-                var otherTile = grid.TileIndicesFor(otherTransform.Coordinates);
+                var otherTile = EntitySystem.Get<SharedMapSystem>().CoordinatesToTile(grid.Owner, grid, otherTransform.Coordinates);
                 var diff = otherTile - tile;
 
                 mask |= diff switch

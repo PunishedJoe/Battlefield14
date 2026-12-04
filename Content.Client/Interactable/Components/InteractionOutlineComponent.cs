@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
 using Robust.Shared.Prototypes;

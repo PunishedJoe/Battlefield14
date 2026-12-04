@@ -1,6 +1,6 @@
+using Content.Shared.Serialization.Prototype;
 using Robust.Shared.Noise;
 using Robust.Shared.Serialization;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Shared.Parallax.Biomes.Layers;
 

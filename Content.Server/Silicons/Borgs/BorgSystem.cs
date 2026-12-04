@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Actions;
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;

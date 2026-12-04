@@ -1,5 +1,5 @@
-﻿using Content.Server.Speech.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Server.Speech.Prototypes;
 
 namespace Content.Server.Speech.Components;
 

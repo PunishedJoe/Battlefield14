@@ -20,7 +20,7 @@ public sealed class ProjectileSystem : SharedProjectileSystem
 {
     [Dependency] private readonly DestructibleSystem _destructibleSystem = default!;
 
-    [Dependency] private readonly IMapManager _mapMan = default!; // Mono
+    [Dependency] private readonly SharedMapSystem _mapMan = default!; // Mono
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;
     [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
 

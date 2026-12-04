@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Linq;
 using System.Numerics;
 using Content.Server.Administration.Logs;
@@ -42,7 +43,6 @@ namespace Content.Server.Explosion.EntitySystems;
 
 public sealed partial class ExplosionSystem : SharedExplosionSystem
 {
-    [Dependency] private readonly IMapManager _mapManager = default!;
     [Dependency] private readonly IRobustRandom _robustRandom = default!;
     [Dependency] private readonly ITileDefinitionManager _tileDefinitionManager = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
@@ -276,7 +276,7 @@ public sealed partial class ExplosionSystem : SharedExplosionSystem
         if (!addLog)
             return;
 
-        var gridFound = _mapManager.TryFindGridAt(mapPos, out var gridUid, out _); // Mono, sanity. Grid ID included with alerts, and mapPos is always used for coords.
+        var gridFound = _map.TryFindGridAt(mapPos, out var gridUid, out _); // Mono, sanity. Grid ID included with alerts, and mapPos is always used for coords.
 
         if (user == null)
         {
@@ -385,7 +385,7 @@ public sealed partial class ExplosionSystem : SharedExplosionSystem
             return null;
 
         var pos = _transformSystem.ToMapCoordinates(entPos);
-        if (!_mapManager.MapExists(pos.MapId))
+        if (!_map.MapExists(pos.MapId))
             return null;
 
         var results = GetExplosionTiles(pos, queued.Proto.ID, queued.TotalIntensity, queued.Slope, queued.MaxTileIntensity);
@@ -419,7 +419,7 @@ public sealed partial class ExplosionSystem : SharedExplosionSystem
 
         // CrystallEdge: include players on adjacent z-levels so explosions are heard across levels.
         // The near sound stays positional; clients echo it onto the listener's level with attenuation.
-        var mapUid = _mapManager.GetMapEntityId(pos.MapId);
+        var mapUid = _map.GetMapOrInvalid(pos.MapId);
         var zLevelMaps = new List<EntityUid>();
         var hasZNetwork = _zLevels.GetNetworkMaps(mapUid, zLevelMaps);
 
@@ -481,7 +481,7 @@ public sealed partial class ExplosionSystem : SharedExplosionSystem
             queued.MaxTileBreak,
             queued.CanCreateVacuum,
             EntityManager,
-            _mapManager,
+            _map,
             visualEnt,
             queued.Cause,
             _map);

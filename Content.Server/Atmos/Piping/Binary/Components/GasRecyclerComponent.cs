@@ -1,6 +1,6 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Atmos;
 using Content.Shared.Construction.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Atmos.Piping.Binary.Components
 {

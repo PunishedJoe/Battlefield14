@@ -1,10 +1,10 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Whitelist;
 using Content.Shared.Containers.ItemSlots;
 using Content.Server.Chemistry.EntitySystems;
 using Content.Shared.Chemistry;
 using Content.Shared.Chemistry.Dispenser;
 using Robust.Shared.Audio;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 using Robust.Shared.Prototypes; // Frontier
 using Content.Shared.Construction.Prototypes; // Frontier
 

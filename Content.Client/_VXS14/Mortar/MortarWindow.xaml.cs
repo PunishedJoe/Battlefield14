@@ -23,7 +23,7 @@ namespace Content.Client._VXS14.Mortar;
 public sealed partial class MortarWindow : DefaultWindow
 {
     [Dependency] private readonly IClientConsoleHost _conHost = default!;
-    [Dependency] private readonly IMapManager _mapManager = default!;
+    private SharedMapSystem MapManager => _entMan.System<SharedMapSystem>();
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IEntityManager _entMan = default!;
@@ -68,6 +68,7 @@ public sealed partial class MortarWindow : DefaultWindow
 
     protected override void EnteredTree()
     {
+        base.EnteredTree();
         ResetOffsets();
     }
 

@@ -1,7 +1,7 @@
-﻿using Content.Shared.Random;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.Random;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Shared.RatKing;
 

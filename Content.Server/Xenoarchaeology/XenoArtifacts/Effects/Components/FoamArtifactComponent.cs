@@ -1,6 +1,6 @@
-﻿using Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Systems;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Systems;
 using Content.Shared.Chemistry.Reagent;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Components;
 

@@ -1,5 +1,5 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.DeviceLinking;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Explosion.Components
 {

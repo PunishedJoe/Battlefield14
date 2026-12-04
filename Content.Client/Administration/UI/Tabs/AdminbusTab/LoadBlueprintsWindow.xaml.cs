@@ -21,7 +21,8 @@ namespace Content.Client.Administration.UI.Tabs.AdminbusTab
 
         protected override void EnteredTree()
         {
-            var mapManager = IoCManager.Resolve<IMapManager>();
+            base.EnteredTree();
+            var mapManager = EntitySystem.Get<SharedMapSystem>();
 
             foreach (var mapId in mapManager.GetAllMapIds())
             {

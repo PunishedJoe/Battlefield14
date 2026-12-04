@@ -1,3 +1,4 @@
+using Content.Server.Timers;
 using System.Linq;
 using Content.Server.Flash.Components;
 using Content.Shared.Flash.Components;
@@ -27,6 +28,7 @@ namespace Content.Server.Flash
 {
     internal sealed class FlashSystem : SharedFlashSystem
     {
+        [Dependency] private readonly EntityTimerSystem _entityTimers = default!;
         [Dependency] private readonly AppearanceSystem _appearance = default!;
         [Dependency] private readonly AudioSystem _audio = default!;
         [Dependency] private readonly SharedChargesSystem _charges = default!;
@@ -99,7 +101,7 @@ namespace Content.Server.Flash
                 _popup.PopupEntity(Loc.GetString("flash-component-becomes-empty"), user);
             }
 
-            uid.SpawnTimer(400, () =>
+            _entityTimers.Start(uid, TimeSpan.FromMilliseconds(400), () =>
             {
                 _appearance.SetData(uid, FlashVisuals.Flashing, false);
                 comp.Flashing = false;

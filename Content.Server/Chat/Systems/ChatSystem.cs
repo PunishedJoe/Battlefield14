@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Collections.Immutable;
 using System.Globalization;
 using System.Linq;

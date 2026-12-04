@@ -1,3 +1,4 @@
+using Content.Server.Timers;
 using Content.Server.Atmos.EntitySystems;
 using Content.Server.Light.Components;
 using Content.Shared.Audio;
@@ -14,6 +15,7 @@ namespace Content.Server.Light.EntitySystems
 {
     public sealed class MatchstickSystem : EntitySystem
     {
+        [Dependency] private readonly EntityTimerSystem _entityTimers = default!;
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
         [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
         [Dependency] private readonly SharedAudioSystem _audio = default!;
@@ -86,7 +88,7 @@ namespace Content.Server.Light.EntitySystems
             // Change state
             SetState(matchstick, component, SmokableState.Lit);
             _litMatches.Add(matchstick);
-            matchstick.Owner.SpawnTimer(component.Duration * 1000, delegate
+            _entityTimers.Start(matchstick.Owner, TimeSpan.FromSeconds(component.Duration), delegate
             {
                 SetState(matchstick, component, SmokableState.Burnt);
                 _litMatches.Remove(matchstick);

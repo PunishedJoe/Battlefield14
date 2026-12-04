@@ -1,7 +1,7 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Cargo.Systems;
 using Content.Shared.Stacks;
 using Content.Shared.Whitelist;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
 
 namespace Content.Server.Cargo.Components;
 

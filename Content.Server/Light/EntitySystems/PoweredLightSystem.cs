@@ -1,3 +1,4 @@
+using Content.Server.Timers;
 using Content.Server.DeviceLinking.Systems;
 using Content.Server.DeviceNetwork;
 using Content.Server.DeviceNetwork.Systems;
@@ -31,6 +32,7 @@ namespace Content.Server.Light.EntitySystems
     /// </summary>
     public sealed class PoweredLightSystem : EntitySystem
     {
+        [Dependency] private readonly EntityTimerSystem _entityTimers = default!;
         [Dependency] private readonly IGameTiming _gameTiming = default!;
         [Dependency] private readonly SharedAmbientSoundSystem _ambientSystem = default!;
         [Dependency] private readonly LightBulbSystem _bulbSystem = default!;
@@ -325,7 +327,7 @@ namespace Content.Server.Light.EntitySystems
             light.LastGhostBlink = time;
 
             ToggleBlinkingLight(uid, light, true);
-            uid.SpawnTimer(light.GhostBlinkingTime, () =>
+            _entityTimers.Start(uid, light.GhostBlinkingTime, () =>
             {
                 ToggleBlinkingLight(uid, light, false);
             });

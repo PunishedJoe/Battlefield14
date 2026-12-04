@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Diagnostics.CodeAnalysis;
 using Content.Shared.Armor;
 using Content.Shared.Clothing.Components;

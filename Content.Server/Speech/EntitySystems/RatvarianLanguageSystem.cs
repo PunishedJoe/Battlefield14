@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Text;
 using System.Text.RegularExpressions;
 using Content.Shared.Speech.Components;

@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using System.Text;
 using Content.Shared.GameTicking;
 using Robust.Shared.Prototypes;

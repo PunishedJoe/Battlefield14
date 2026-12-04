@@ -1,6 +1,5 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Parallax.Biomes.Markers;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Dictionary;
 
 namespace Content.Shared.Procedural.Loot;
 

@@ -1,3 +1,4 @@
+using Content.Shared.Serialization.Prototype;
 using Content.Shared.Eye.Blinding.Components;
 using Content.Shared.StatusEffect;
 

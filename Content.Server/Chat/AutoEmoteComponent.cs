@@ -1,8 +1,8 @@
 namespace Content.Server.Chat;
 
+using Content.Shared.Serialization.Prototype;
 using Content.Server.Chat.Systems;
 using Content.Shared.Chat.Prototypes;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Set;
 
 /// <summary>
 /// Causes an entity to automatically emote at a set interval.

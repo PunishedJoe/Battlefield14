@@ -3,8 +3,8 @@ using Content.Shared.Access.Components;
 using System.Text;
 namespace Content.Shared.Cargo
 {
-    [NetSerializable, Serializable]
-    public sealed class CargoOrderData
+    [DataDefinition, NetSerializable, Serializable]
+    public sealed partial class CargoOrderData
     {
         /// <summary>
         /// Price when the order was added.
@@ -47,6 +47,14 @@ namespace Content.Shared.Cargo
         public string? Approver;
 
         public NetEntity? Computer = null;
+
+        private CargoOrderData()
+        {
+            ProductId = string.Empty;
+            ProductName = string.Empty;
+            Requester = string.Empty;
+            Reason = string.Empty;
+        }
 
         public CargoOrderData(int orderId, string productId, string productName, int price, int amount, string requester, string reason, NetEntity? computer)
         {

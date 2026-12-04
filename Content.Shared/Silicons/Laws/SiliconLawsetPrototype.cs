@@ -1,7 +1,7 @@
-﻿using Content.Shared.FixedPoint;
+﻿using Content.Shared.Serialization.Prototype;
+using Content.Shared.FixedPoint;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.List;
 
 namespace Content.Shared.Silicons.Laws;
 
