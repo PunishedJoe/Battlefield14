@@ -1,5 +1,6 @@
 {
 	"version": 1,
+	"rsic": false,
 	"license": "CC-BY-SA-3.0",
 	"copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/blob/c473a8bcc28fbd80827dfca5660d81ca6e833e2c/icons/hud/screen_ai.dmi , some sprites updated by ScarKy0(Discord), door actions by ScarKy0(Discord) and @Max_tanuki(Twitter)",
 	"size": {

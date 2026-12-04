@@ -28,7 +28,7 @@
         - type: StationNameSetup
           mapNameTemplate: "ODP 'Cassius'"
         - type: ExtraStationInformation
-          iconPath: /Textures/_Battlefield14/poi_icons.rsi/barackobama.png
+          iconPath: /Textures/_Battlefield14/poi_icons/barackobama.png
           stationSubtext: 'frontier-lobby-frontier-subtext' # TODO
           stationDescription: 'frontier-lobby-frontier-subtext' # TODO
           lobbySortOrder: 1

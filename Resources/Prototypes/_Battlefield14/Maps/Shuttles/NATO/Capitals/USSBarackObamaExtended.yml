@@ -29,7 +29,7 @@
         - type: StationNameSetup
           mapNameTemplate: 'USS Barack Obama'
         - type: ExtraStationInformation
-          iconPath: /Textures/_Battlefield14/poi_icons.rsi/barackobama.png
+          iconPath: /Textures/_Battlefield14/poi_icons/barackobama.png
           stationSubtext: 'USS Barack Obama'
           stationDescription: 'A Jefferson Davis class spacecraft carrier, pride and joy of the United States Space Force.'
           lobbySortOrder: 2
