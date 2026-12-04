@@ -4,7 +4,7 @@
   name: NATO
   description: nato-description
   color: "#203564"
-  image: /Textures/_Battlefield14/poi_icons.rsi/barackobama.png
+  image: /Textures/_Battlefield14/poi_icons/barackobama.png
 
 - type: company
   id: PACT
@@ -12,4 +12,4 @@
   name: Warsaw Pact
   description: pact-description
   color: "#a02829"
-  image: /Textures/_Battlefield14/poi_icons.rsi/svogoydin.png
+  image: /Textures/_Battlefield14/poi_icons/svogoydin.png

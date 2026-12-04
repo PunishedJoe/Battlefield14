@@ -29,7 +29,7 @@
         - type: StationNameSetup
           mapNameTemplate: 'SVO Goydin'
         - type: ExtraStationInformation
-          iconPath: /Textures/_Battlefield14/poi_icons.rsi/svogoydin.png
+          iconPath: /Textures/_Battlefield14/poi_icons/svogoydin.png
           stationSubtext: 'SVO Goydin'
           stationDescription: "A Katsap class spacecraft carrier, woe to whoever crosses her."
           lobbySortOrder: 3
