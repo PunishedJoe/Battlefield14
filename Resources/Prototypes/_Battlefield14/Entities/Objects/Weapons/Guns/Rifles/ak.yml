@@ -953,7 +953,7 @@
     slots:
       gun_magazine:
         name: Magazine
-        startingItem: MagazineRifleRPK74Black
+        startingItem: MagazineRifleAK74CasketBlack
         insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
         ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
         priority: 2
@@ -1013,7 +1013,7 @@
     slots:
       gun_magazine:
         name: Magazine
-        startingItem: MagazineRifleRPK74Black
+        startingItem: MagazineRifleAK74CasketBlack
         insertSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magin.ogg
         ejectSound: /Audio/_Battlefield14/Weapons/Guns/AK_545/uc_ak_magout.ogg
         priority: 2

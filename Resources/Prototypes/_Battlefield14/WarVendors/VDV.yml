@@ -82,9 +82,9 @@
       - id: WeaponRifleRUAK12
         amount: 50
       - id: WeaponRifleRUAK15
-        amount: 2
-      - id: WeaponRifleRUAK203
         amount: 3
+      - id: WeaponRifleRUAK203
+        amount: 2
       - id: WeaponRifleRUAKS74U
         amount: 5
       - id: WeaponSubmachinegunRUVityaz
@@ -259,9 +259,9 @@
         amount: 5
       - id: BoxMagazineASVALShort
         amount: 5
-      - id: BoxMagazineAK203
+      - id: BoxMagazineAK103
         amount: 3
-      - id: BoxMagazineAKM
+      - id: BoxMagazineAK203
         amount: 2
       - id: BoxFlare
         amount: 4
@@ -275,6 +275,8 @@
         amount: 2
       - id: MagazineBox762x39
         amount: 5
+      - id: MagazineBox9x39
+        amount: 2
       - id: MagazineBox762x54r
         amount: 4
       - id: MagazineBox9x19Big

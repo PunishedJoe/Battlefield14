@@ -41,7 +41,7 @@
 - type: startingGear
   id: USPDSWATSquadLeader
   equipment:
-    id: USPDSWATOfficerPDA
+    id: USPDSWATSquadLeaderPDA
     head: ClothingHeadHatHelmetSurplus
     ears: ClothingHeadsetAltWPS
     belt: ClothingBeltStationSecurityFilledSWAT
