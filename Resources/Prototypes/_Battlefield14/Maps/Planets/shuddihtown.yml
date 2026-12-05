@@ -22,7 +22,7 @@
             SuspectUS: [ 20, 20 ]
             USPDSWATLieutenant: [ 1, 1 ]
             USPDSWATSquadLeader: [ 2, 2 ]
-            USPDSWATOfficer: [ 6, 6 ]
+            USPDSWATOfficer: [ 2, 2 ]
             CivilianRUEMT: [ 1, 1 ]
         - type: CEStationZLevels
           mapsAbove:

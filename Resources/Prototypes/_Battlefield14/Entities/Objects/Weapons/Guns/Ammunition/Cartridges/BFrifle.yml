@@ -201,7 +201,7 @@
   - type: Appearance
   - type: SpentAmmoVisuals
 
-#region 7.62x75mm
+#region 7.62x57
 
 - type: entity
   id: BF_CartridgeRifle792x57

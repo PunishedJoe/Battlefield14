@@ -29,6 +29,8 @@
     zeroVisible: false
   - type: Appearance
 
+#region 5.56
+
 - type: entity
   parent: BaseItem
   id: MagazineBox556x45Big
@@ -85,6 +87,8 @@
     zeroVisible: false
   - type: Appearance
 
+#region 7.62x51
+
 - type: entity
   parent: MagazineBox556x45Big
   id: MagazineBox762x51Big
@@ -135,6 +139,8 @@
     steps: 4
     zeroVisible: false
   - type: Appearance
+
+#region 5.45
 
 - type: entity
   parent: MagazineBox556x45Big
@@ -187,6 +193,8 @@
     zeroVisible: false
   - type: Appearance
 
+#region 7.62x39
+
 - type: entity
   parent: MagazineBox556x45Big
   id: MagazineBox762x39Big
@@ -238,6 +246,8 @@
     zeroVisible: false
   - type: Appearance
 
+#region 7.62x54mmR
+
 - type: entity
   parent: MagazineBox556x45Big
   id: MagazineBox762x54rBig
@@ -276,6 +286,32 @@
     whitelist:
       tags:
         - BF_CartridgeRifle762x54r
+  - type: Sprite
+    sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/5.56x45mm.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-3
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 4
+    zeroVisible: false
+  - type: Appearance
+
+#region 9x39
+
+- type: entity
+  parent: MagazineBoxBF14
+  id: MagazineBox9x39
+  name: ammunition pack (9x39mm)
+  components:
+  - type: BallisticAmmoProvider
+    capacity: 60
+    proto: BF_CartridgeRifle9x39
+    whitelist:
+      tags:
+        - BF_CartridgeRifle9x39
   - type: Sprite
     sprite: _Mono/Objects/Weapons/Guns/Ammunition/Boxes/5.56x45mm.rsi
     layers:

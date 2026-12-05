@@ -277,3 +277,16 @@
   components:
   - type: BallisticAmmoProvider
     proto: BF_CartridgeRifle762x39TracerGreen
+
+- type: entity
+  parent: MagazineRifleAK74Black
+  id: MagazineRifleAK74CasketBlack
+  name: "AK-74 casket magazine"
+  description: A quad stack AK-74 magazine of questionable reliability. Chunky!
+  components:
+  - type: Item
+    size: Normal
+  - type: BallisticAmmoProvider
+    capacity: 60
+  - type: Sprite
+    sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Magazines/Rifle/AK74casketblack.rsi
