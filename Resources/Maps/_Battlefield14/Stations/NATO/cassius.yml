@@ -5662,7 +5662,7 @@ entities:
     - type: Transform
       pos: -19.649271,-16.361454
       parent: 1
-- proto: BF14FogSpawner10
+- proto: RMCFogSpawner15
   entities:
   - uid: 8011
     components:
@@ -48664,65 +48664,6 @@ entities:
     components:
     - type: Transform
       pos: -32.5,-47.5
-      parent: 1
-- proto: WeaponTurretNATOUSStingerLauncher
-  entities:
-  - uid: 1699
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -61.5,18.5
-      parent: 1
-  - uid: 1709
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 0.5,24.5
-      parent: 1
-  - uid: 1710
-    components:
-    - type: Transform
-      pos: -61.5,-16.5
-      parent: 1
-  - uid: 1711
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 59.5,18.5
-      parent: 1
-  - uid: 1712
-    components:
-    - type: Transform
-      pos: 0.5,-72.5
-      parent: 1
-  - uid: 1713
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 50.5,-26.5
-      parent: 1
-  - uid: 1744
-    components:
-    - type: Transform
-      pos: 58.5,-16.5
-      parent: 1
-  - uid: 1745
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -53.5,-26.5
-      parent: 1
-  - uid: 1753
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 30.5,9.5
-      parent: 1
-  - uid: 1754
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -31.5,9.5
       parent: 1
 - proto: WeaponTurretTRUMPCARDODP
   entities:
